@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "grimbralabismo",
+  "version": "${version}",
+  "name": "Grimbral: El Abismo",
+  "description": "Biomas de Sangre y Corrupcion debajo de la bedrock (Y=-256), Fragmento de Corazon y mecanicas de evento para FoviStudios.",
+  "authors": [
+    "FoviStudios"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fovistudios.grimbralabismo.GrimbralAbismoMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
