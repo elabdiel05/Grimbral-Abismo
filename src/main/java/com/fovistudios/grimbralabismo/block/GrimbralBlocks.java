@@ -46,7 +46,7 @@ public class GrimbralBlocks {
     public static final Block BLOQUE_DILITIO = register("bloque_dilitio", props(8.0f, 20.0f, BlockSoundGroup.AMETHYST_BLOCK).luminance(s -> 12));
     public static final Block CRISTAL_DILITIO = register("cristal_dilitio",
             new AmethystClusterBlock(7.0f, 3.0f, props(3.0f, 6.0f, BlockSoundGroup.AMETHYST_CLUSTER).luminance(s -> 10).nonOpaque()));
-    public static final Block ALTAR_CORAZON = register("altar_corazon", props(15.0f, 1200.0f, BlockSoundGroup.DEEPSLATE_BRICKS).luminance(s -> 8));
+    public static final Block ALTAR_CORAZON = register("altar_corazon", props(15.0f, 1200.0f, BlockSoundGroup.DEEPSLATE_BRICKS).luminance(s -> 8).nonOpaque());
     public static final Block FRAGMENTO_CORAZON_BLOQUE = register("fragmento_corazon_bloque", props(10.0f, 1200.0f, BlockSoundGroup.NETHER_WART).luminance(s -> 15).nonOpaque());
 
     // --- Frutas colgantes (4 fases: age 0..3) ---

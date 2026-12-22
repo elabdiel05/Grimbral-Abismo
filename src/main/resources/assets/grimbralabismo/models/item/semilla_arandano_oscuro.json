@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "grimbralabismo:item/semilla_arandano_oscuro" }
+}

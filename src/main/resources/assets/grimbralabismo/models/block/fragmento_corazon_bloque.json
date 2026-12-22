@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "grimbralabismo:block/fragmento_corazon_bloque",
+    "core": "grimbralabismo:block/fragmento_corazon_bloque"
+  },
+  "elements": [
+    {
+      "from": [5, 5, 5], "to": [11, 13, 11], "shade": false,
+      "faces": {
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#core" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#core" },
+        "north": { "uv": [2, 2, 14, 14], "texture": "#core" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#core" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#core" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#core" }
+      }
+    },
+    {
+      "from": [6, 13, 6], "to": [10, 15, 10], "shade": false,
+      "faces": {
+        "up":    { "uv": [4, 4, 12, 12], "texture": "#core" },
+        "north": { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "south": { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "west":  { "uv": [4, 4, 12, 8], "texture": "#core" },
+        "east":  { "uv": [4, 4, 12, 8], "texture": "#core" }
+      }
+    },
+    {
+      "from": [6, 3, 6], "to": [10, 5, 10], "shade": false,
+      "faces": {
+        "down":  { "uv": [4, 4, 12, 12], "texture": "#core" },
+        "north": { "uv": [4, 8, 12, 12], "texture": "#core" },
+        "south": { "uv": [4, 8, 12, 12], "texture": "#core" },
+        "west":  { "uv": [4, 8, 12, 12], "texture": "#core" },
+        "east":  { "uv": [4, 8, 12, 12], "texture": "#core" }
+      }
+    },
+    {
+      "from": [1, 8, 1], "to": [3, 12, 3], "shade": false,
+      "faces": {
+        "down":  { "uv": [4, 4, 8, 8], "texture": "#core" },
+        "up":    { "uv": [4, 4, 8, 8], "texture": "#core" },
+        "north": { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "south": { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "west":  { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "east":  { "uv": [4, 4, 8, 12], "texture": "#core" }
+      }
+    },
+    {
+      "from": [13, 6, 13], "to": [15, 10, 15], "shade": false,
+      "faces": {
+        "down":  { "uv": [4, 4, 8, 8], "texture": "#core" },
+        "up":    { "uv": [4, 4, 8, 8], "texture": "#core" },
+        "north": { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "south": { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "west":  { "uv": [4, 4, 8, 12], "texture": "#core" },
+        "east":  { "uv": [4, 4, 8, 12], "texture": "#core" }
+      }
+    }
+  ]
+}

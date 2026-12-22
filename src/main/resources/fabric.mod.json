@@ -11,6 +11,9 @@
   "entrypoints": {
     "main": [
       "com.fovistudios.grimbralabismo.GrimbralAbismoMod"
+    ],
+    "client": [
+      "com.fovistudios.grimbralabismo.GrimbralAbismoClient"
     ]
   },
   "depends": {
