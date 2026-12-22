@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "grimbralabismo:corazon_roto" },
+    { "item": "grimbralabismo:gema_sangre" }
+  ],
+  "result": {
+    "id": "grimbralabismo:fragmento_corazon",
+    "count": 1
+  }
+}

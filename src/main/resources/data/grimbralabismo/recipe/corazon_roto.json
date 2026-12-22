@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P P",
+    "LSL",
+    " R "
+  ],
+  "key": {
+    "P": { "item": "grimbralabismo:pepita_sanguinita" },
+    "L": { "item": "grimbralabismo:lingote_sanguinita" },
+    "S": { "item": "grimbralabismo:bloque_sangre_coagulada" },
+    "R": { "item": "grimbralabismo:roca_sanguinea" }
+  },
+  "result": {
+    "id": "grimbralabismo:corazon_roto",
+    "count": 1
+  }
+}

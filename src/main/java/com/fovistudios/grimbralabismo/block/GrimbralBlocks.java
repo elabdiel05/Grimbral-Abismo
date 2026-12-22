@@ -44,6 +44,7 @@ public class GrimbralBlocks {
     public static final Block BALDOSA_GRIMBRAL = register("baldosa_grimbral", props(6.0f, 18.0f, BlockSoundGroup.DEEPSLATE_TILES));
     public static final Block HIERRO_RECALENTADO = register("hierro_recalentado", props(9.0f, 30.0f, BlockSoundGroup.METAL).luminance(s -> 6));
     public static final Block BLOQUE_DILITIO = register("bloque_dilitio", props(8.0f, 20.0f, BlockSoundGroup.AMETHYST_BLOCK).luminance(s -> 12));
+    public static final Block YUNQUE_DILITIO = register("yunque_dilitio", props(10.0f, 1200.0f, BlockSoundGroup.ANVIL).luminance(s -> 5).nonOpaque());
     public static final Block CRISTAL_DILITIO = register("cristal_dilitio",
             new AmethystClusterBlock(7.0f, 3.0f, props(3.0f, 6.0f, BlockSoundGroup.AMETHYST_CLUSTER).luminance(s -> 10).nonOpaque()));
     public static final Block ALTAR_CORAZON = register("altar_corazon", props(15.0f, 1200.0f, BlockSoundGroup.DEEPSLATE_BRICKS).luminance(s -> 8).nonOpaque());
