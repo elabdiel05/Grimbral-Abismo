@@ -1,8 +1,10 @@
 package com.fovistudios.grimbralabismo;
 
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
+import com.fovistudios.grimbralabismo.command.GrimbralCommands;
 import com.fovistudios.grimbralabismo.item.GrimbralArmorMaterials;
 import com.fovistudios.grimbralabismo.item.GrimbralItems;
+import com.fovistudios.grimbralabismo.world.GrimbralWorldGen;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.block.Block;
@@ -42,6 +44,8 @@ public class GrimbralAbismoMod implements ModInitializer {
         GrimbralArmorMaterials.init();
         GrimbralItems.init();
         GrimbralBlocks.init();
+        GrimbralWorldGen.init();
+        GrimbralCommands.init();
         LOGGER.info("Grimbral: El Abismo cargado correctamente (MC 1.21.1, min_y=-256).");
     }
 }
