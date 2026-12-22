@@ -1,6 +1,7 @@
 package com.fovistudios.grimbralabismo;
 
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
+import com.fovistudios.grimbralabismo.item.GrimbralArmorMaterials;
 import com.fovistudios.grimbralabismo.item.GrimbralItems;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
@@ -38,6 +39,7 @@ public class GrimbralAbismoMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        GrimbralArmorMaterials.init();
         GrimbralItems.init();
         GrimbralBlocks.init();
         LOGGER.info("Grimbral: El Abismo cargado correctamente (MC 1.21.1, min_y=-256).");
