@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/tronco_podrido" } }
+  "variants": {
+    "axis=x": { "model": "grimbralabismo:block/tronco_podrido_horizontal", "x": 90, "y": 90 },
+    "axis=y": { "model": "grimbralabismo:block/tronco_podrido" },
+    "axis=z": { "model": "grimbralabismo:block/tronco_podrido_horizontal", "x": 90 }
+  }
 }

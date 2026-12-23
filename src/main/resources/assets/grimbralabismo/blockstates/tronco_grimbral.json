@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/tronco_grimbral" } }
+  "variants": {
+    "axis=x": { "model": "grimbralabismo:block/tronco_grimbral_horizontal", "x": 90, "y": 90 },
+    "axis=y": { "model": "grimbralabismo:block/tronco_grimbral" },
+    "axis=z": { "model": "grimbralabismo:block/tronco_grimbral_horizontal", "x": 90 }
+  }
 }

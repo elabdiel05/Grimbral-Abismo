@@ -1,7 +1,16 @@
 {
-  "type": "minecraft:smelting",
-  "ingredient": { "item": "grimbralabismo:lingote_sanguinita" },
-  "result": { "id": "grimbralabismo:lingote_coagulado" },
-  "experience": 1.0,
-  "cookingtime": 400
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DSD",
+    "S S",
+    "DSD"
+  ],
+  "key": {
+    "D": { "item": "grimbralabismo:lingote_dilitio" },
+    "S": { "item": "grimbralabismo:lingote_sanguinita" }
+  },
+  "result": {
+    "id": "grimbralabismo:lingote_coagulado",
+    "count": 1
+  }
 }

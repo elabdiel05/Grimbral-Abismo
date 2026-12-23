@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.fovistudios.grimbralabismo.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GrimbralPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

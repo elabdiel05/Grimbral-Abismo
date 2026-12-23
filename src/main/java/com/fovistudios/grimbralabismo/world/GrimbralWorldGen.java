@@ -248,6 +248,12 @@ public class GrimbralWorldGen {
                     }
                 }
 
+                // 1.5. Vaciar aire de la bóveda (evita que pizarra profunda vanilla tape la caverna)
+                for (int y = floorY + 1; y < ceilY; y++) {
+                    pos.set(wx, y, wz);
+                    chunk.setBlockState(pos, Blocks.AIR.getDefaultState(), false);
+                }
+
                 // 2. Techo debajo de la bedrock (evita mirar solo bedrock aburrida)
                 for (int y = -65; y >= ceilY; y--) {
                     pos.set(wx, y, wz);
@@ -370,8 +376,7 @@ public class GrimbralWorldGen {
         if (wx == ax && wz == az) {
             pos.set(wx, floorY + 1, wz);
             chunk.setBlockState(pos, GrimbralBlocks.ALTAR_CORAZON.getDefaultState(), false);
-            pos.set(wx, floorY + 2, wz);
-            chunk.setBlockState(pos, GrimbralBlocks.FRAGMENTO_CORAZON_BLOQUE.getDefaultState(), false);
+
         }
     }
 

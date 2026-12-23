@@ -1,6 +1,8 @@
 package com.fovistudios.grimbralabismo.item;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
+import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
+import com.fovistudios.grimbralabismo.effect.GrimbralStatusEffects;
 import net.minecraft.component.type.FoodComponent;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -22,25 +24,25 @@ import java.util.List;
 public class GrimbralItems {
     public static final List<Item> ALL_ITEMS = new ArrayList<>();
 
+    // Manzana Sangrienta -> Ligamento de Alma por 30 minutos (36000 ticks)
     public static final FoodComponent MANZANA_SANGRIENTA_FOOD = new FoodComponent.Builder()
             .nutrition(6)
             .saturationModifier(0.8f)
             .statusEffect(new StatusEffectInstance(StatusEffects.REGENERATION, 100, 1), 1.0f)
-            .statusEffect(new StatusEffectInstance(StatusEffects.STRENGTH, 200, 0), 1.0f)
-            .statusEffect(new StatusEffectInstance(StatusEffects.HUNGER, 160, 0), 0.7f)
+            .statusEffect(new StatusEffectInstance(GrimbralStatusEffects.LIGAMENTO_ALMA, 36000, 0), 1.0f)
             .alwaysEdible()
             .build();
 
+    // Arándano Oscuro -> Visión Nocturna por 5 minutos (6000 ticks)
     public static final FoodComponent ARANDANO_OSCURO_FOOD = new FoodComponent.Builder()
             .nutrition(4)
             .saturationModifier(0.5f)
-            .statusEffect(new StatusEffectInstance(StatusEffects.NIGHT_VISION, 300, 0), 1.0f)
-            .statusEffect(new StatusEffectInstance(StatusEffects.RESISTANCE, 120, 0), 1.0f)
+            .statusEffect(new StatusEffectInstance(StatusEffects.NIGHT_VISION, 6000, 0), 1.0f)
             .alwaysEdible()
             .build();
 
     // Materiales y reliquias
-    public static final Item FRAGMENTO_CORAZON  = register("fragmento_corazon", new Item.Settings().maxCount(1).rarity(Rarity.EPIC).fireproof());
+    public static final Item FRAGMENTO_CORAZON  = register("fragmento_corazon", new CorazonAbismoItem(new Item.Settings().maxCount(1).rarity(Rarity.EPIC).fireproof().food(CorazonAbismoItem.FOOD)));
     public static final Item CORAZON_ROTO       = register("corazon_roto", new Item.Settings().maxCount(1).rarity(Rarity.RARE).fireproof());
     public static final Item GEMA_SANGRE        = register("gema_sangre", new Item.Settings().maxCount(1).rarity(Rarity.EPIC).fireproof());
     public static final Item VENDAJE            = register("vendaje", new VendajeItem(new Item.Settings().maxCount(16)));
@@ -57,11 +59,11 @@ public class GrimbralItems {
     public static final Item MOLDE_PALA         = register("molde_pala", new Item.Settings());
     public static final Item MOLDE_AZADA        = register("molde_azada", new Item.Settings());
 
-    // Frutas y semillas
+    // Frutas y semillas colgantes
     public static final Item MANZANA_SANGRIENTA         = register("manzana_sangrienta", new Item.Settings().food(MANZANA_SANGRIENTA_FOOD));
-    public static final Item SEMILLA_MANZANA_SANGRIENTA = register("semilla_manzana_sangrienta", new Item.Settings());
+    public static final Item SEMILLA_MANZANA_SANGRIENTA = register("semilla_manzana_sangrienta", new ColganteSeedItem(() -> GrimbralBlocks.CULTIVO_MANZANA_SANGRIENTA, new Item.Settings()));
     public static final Item ARANDANO_OSCURO            = register("arandano_oscuro", new Item.Settings().food(ARANDANO_OSCURO_FOOD));
-    public static final Item SEMILLA_ARANDANO_OSCURO    = register("semilla_arandano_oscuro", new Item.Settings());
+    public static final Item SEMILLA_ARANDANO_OSCURO    = register("semilla_arandano_oscuro", new ColganteSeedItem(() -> GrimbralBlocks.CULTIVO_ARANDANO_OSCURO, new Item.Settings()));
 
     // Herramientas de Dilitio
     public static final Item ESPADA_DILITIO = register("espada_dilitio",

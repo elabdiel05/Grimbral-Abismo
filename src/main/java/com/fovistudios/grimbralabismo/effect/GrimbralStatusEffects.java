@@ -70,6 +70,9 @@ public class GrimbralStatusEffects {
                 }
             });
 
+    public static final RegistryEntry<StatusEffect> LIGAMENTO_ALMA = register("ligamento_alma",
+            new StatusEffect(StatusEffectCategory.BENEFICIAL, 0xB84DFF) {});
+
     private static RegistryEntry<StatusEffect> register(String name, StatusEffect effect) {
         return Registry.registerReference(Registries.STATUS_EFFECT, Identifier.of(GrimbralAbismoMod.MOD_ID, name), effect);
     }

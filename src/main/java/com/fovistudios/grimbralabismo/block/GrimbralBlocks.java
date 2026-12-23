@@ -1,10 +1,13 @@
 package com.fovistudios.grimbralabismo.block;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
+import com.fovistudios.grimbralabismo.fluid.GrimbralFluids;
 import com.fovistudios.grimbralabismo.item.GrimbralItems;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.AmethystClusterBlock;
 import net.minecraft.block.Block;
+import net.minecraft.block.PillarBlock;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -24,7 +27,7 @@ public class GrimbralBlocks {
     public static final Block BLOQUE_SANGRE_COAGULADA = register("bloque_sangre_coagulada", props(6.0f, 12.0f, BlockSoundGroup.NETHER_WART));
     public static final Block VENAS_GRIMBRAL = register("venas_grimbral", props(2.5f, 5.0f, BlockSoundGroup.NETHER_WART));
     public static final Block HUESO_SANGUINEO = register("hueso_sanguineo", props(4.0f, 8.0f, BlockSoundGroup.BONE));
-    public static final Block TRONCO_GRIMBRAL = register("tronco_grimbral", props(4.0f, 6.0f, BlockSoundGroup.NETHER_WOOD));
+    public static final Block TRONCO_GRIMBRAL = register("tronco_grimbral", new PillarBlock(props(4.0f, 6.0f, BlockSoundGroup.NETHER_WOOD)));
     public static final Block TABLONES_GRIMBRAL = register("tablones_grimbral", props(3.5f, 6.0f, BlockSoundGroup.NETHER_WOOD));
     public static final Block HOJAS_SANGUINEAS = register("hojas_sanguineas", props(0.5f, 1.0f, BlockSoundGroup.GRASS).nonOpaque());
     public static final Block BROTE_GRIMBRAL = register("brote_grimbral", props(0.2f, 0.2f, BlockSoundGroup.GRASS).noCollision().nonOpaque());
@@ -34,7 +37,7 @@ public class GrimbralBlocks {
     public static final Block ROCA_PROFUNDA_GRIMBRAL = register("roca_profunda_grimbral", props(12.0f, 1200.0f, BlockSoundGroup.DEEPSLATE));
     public static final Block GRAVA_OSEA = register("grava_osea", props(1.8f, 3.0f, BlockSoundGroup.BONE));
     public static final Block RAICES_SANGUINEAS = register("raices_sanguineas", props(3.0f, 5.0f, BlockSoundGroup.NETHER_WART));
-    public static final Block TRONCO_PODRIDO = register("tronco_podrido", props(3.5f, 5.0f, BlockSoundGroup.NETHER_WOOD));
+    public static final Block TRONCO_PODRIDO = register("tronco_podrido", new PillarBlock(props(3.5f, 5.0f, BlockSoundGroup.NETHER_WOOD)));
     public static final Block TABLONES_PODRIDOS = register("tablones_podridos", props(3.0f, 5.0f, BlockSoundGroup.NETHER_WOOD));
     public static final Block HOJAS_CENIZA = register("hojas_ceniza", props(0.5f, 1.0f, BlockSoundGroup.GRASS).nonOpaque());
     public static final Block BROTE_PODRIDO = register("brote_podrido", props(0.2f, 0.2f, BlockSoundGroup.GRASS).noCollision().nonOpaque());
@@ -45,20 +48,32 @@ public class GrimbralBlocks {
     public static final Block HIERRO_RECALENTADO = register("hierro_recalentado", props(9.0f, 30.0f, BlockSoundGroup.METAL).luminance(s -> 6));
     public static final Block BLOQUE_DILITIO = register("bloque_dilitio", props(8.0f, 20.0f, BlockSoundGroup.AMETHYST_BLOCK).luminance(s -> 12));
     public static final Block ROCA_ANTI_ACIDO = register("roca_anti_acido", props(18.0f, 1800.0f, BlockSoundGroup.DEEPSLATE));
-    public static final Block ACIDO = register("acido", new AcidoBlock(AbstractBlock.Settings.create().noCollision().strength(-1.0f, 3600000.0f).luminance(s -> 10).nonOpaque().sounds(BlockSoundGroup.SLIME)));
+    public static final Block ACIDO = register("acido", new AcidoBlock(
+            GrimbralFluids.STILL_ACIDO,
+            AbstractBlock.Settings.create()
+                    .replaceable()
+                    .noCollision()
+                    .strength(100.0f)
+                    .pistonBehavior(PistonBehavior.DESTROY)
+                    .dropsNothing()
+                    .liquid()
+                    .luminance(s -> 10)
+                    .sounds(BlockSoundGroup.SLIME)
+    ));
     public static final Block YUNQUE_DILITIO = register("yunque_dilitio", new YunqueDilitioBlock(props(10.0f, 1200.0f, BlockSoundGroup.ANVIL).luminance(s -> 5).nonOpaque()));
     public static final Block CRISTAL_DILITIO = register("cristal_dilitio",
             new AmethystClusterBlock(7.0f, 3.0f, props(3.0f, 6.0f, BlockSoundGroup.AMETHYST_CLUSTER).luminance(s -> 10).nonOpaque()));
     public static final Block ALTAR_CORAZON = register("altar_corazon", props(15.0f, 1200.0f, BlockSoundGroup.DEEPSLATE_BRICKS).luminance(s -> 8).nonOpaque());
-    public static final Block FRAGMENTO_CORAZON_BLOQUE = register("fragmento_corazon_bloque", props(10.0f, 1200.0f, BlockSoundGroup.NETHER_WART).luminance(s -> 15).nonOpaque());
 
     // --- Frutas colgantes (4 fases: age 0..3) ---
     public static final Block CULTIVO_MANZANA_SANGRIENTA = registerBlockOnly("cultivo_manzana_sangrienta",
             new GrimbralFruitBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.GRASS).nonOpaque(),
-                    () -> GrimbralItems.MANZANA_SANGRIENTA));
+                    () -> GrimbralItems.MANZANA_SANGRIENTA,
+                    () -> GrimbralItems.SEMILLA_MANZANA_SANGRIENTA));
     public static final Block CULTIVO_ARANDANO_OSCURO = registerBlockOnly("cultivo_arandano_oscuro",
             new GrimbralFruitBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.GRASS).nonOpaque().luminance(s -> s.get(GrimbralFruitBlock.AGE) == 3 ? 6 : 0),
-                    () -> GrimbralItems.ARANDANO_OSCURO));
+                    () -> GrimbralItems.ARANDANO_OSCURO,
+                    () -> GrimbralItems.SEMILLA_ARANDANO_OSCURO));
 
     private static AbstractBlock.Settings props(float strength, float resistance, BlockSoundGroup sound) {
         return AbstractBlock.Settings.create().strength(strength, resistance).sounds(sound).requiresTool();

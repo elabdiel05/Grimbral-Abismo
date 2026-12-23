@@ -1,4 +1,7 @@
 {
   "parent": "minecraft:block/cube_column",
-  "textures": { "end": "grimbralabismo:block/tronco_podrido_top", "side": "grimbralabismo:block/tronco_podrido_side" }
+  "textures": {
+    "end": "grimbralabismo:block/tronco_podrido_top",
+    "side": "grimbralabismo:block/tronco_podrido_side"
+  }
 }
