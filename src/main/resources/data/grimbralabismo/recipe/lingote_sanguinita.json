@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": { "item": "grimbralabismo:pepita_sanguinita" }
+  },
+  "result": { "id": "grimbralabismo:lingote_sanguinita", "count": 1 }
+}
