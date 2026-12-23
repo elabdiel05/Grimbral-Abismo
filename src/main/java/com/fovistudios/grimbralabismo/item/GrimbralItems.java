@@ -51,6 +51,11 @@ public class GrimbralItems {
     public static final Item LINGOTE_COAGULADO  = register("lingote_coagulado", new Item.Settings().fireproof());
     public static final Item PLANTILLA_DILITIO  = register("plantilla_dilitio", new Item.Settings());
     public static final Item MOLDE_ARMADURA     = register("molde_armadura", new Item.Settings());
+    public static final Item MOLDE_ESPADA       = register("molde_espada", new Item.Settings());
+    public static final Item MOLDE_PICO         = register("molde_pico", new Item.Settings());
+    public static final Item MOLDE_HACHA        = register("molde_hacha", new Item.Settings());
+    public static final Item MOLDE_PALA         = register("molde_pala", new Item.Settings());
+    public static final Item MOLDE_AZADA        = register("molde_azada", new Item.Settings());
 
     // Frutas y semillas
     public static final Item MANZANA_SANGRIENTA         = register("manzana_sangrienta", new Item.Settings().food(MANZANA_SANGRIENTA_FOOD));

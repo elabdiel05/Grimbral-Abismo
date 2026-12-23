@@ -1,1 +1,7 @@
-{"type":"minecraft:crafting_shaped","category":"equipment","pattern":["DD"," P"," P"],"key":{"D":{"item":"grimbralabismo:lingote_dilitio"},"P":{"item":"minecraft:stick"}},"result":{"id":"grimbralabismo:azada_dilitio","count":1}}
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "grimbralabismo:plantilla_dilitio" },
+  "base": { "item": "minecraft:diamond_hoe" },
+  "addition": { "item": "grimbralabismo:molde_azada" },
+  "result": { "id": "grimbralabismo:azada_dilitio" }
+}
