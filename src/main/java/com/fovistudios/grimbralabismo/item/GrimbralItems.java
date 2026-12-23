@@ -44,6 +44,7 @@ public class GrimbralItems {
     public static final Item CORAZON_ROTO       = register("corazon_roto", new Item.Settings().maxCount(1).rarity(Rarity.RARE).fireproof());
     public static final Item GEMA_SANGRE        = register("gema_sangre", new Item.Settings().maxCount(1).rarity(Rarity.EPIC).fireproof());
     public static final Item VENDAJE            = register("vendaje", new VendajeItem(new Item.Settings().maxCount(16)));
+    public static final Item FRAGMENTO_DILITIO  = register("fragmento_dilitio", new Item.Settings());
     public static final Item LINGOTE_DILITIO    = register("lingote_dilitio", new Item.Settings());
     public static final Item PEPITA_SANGUINITA  = register("pepita_sanguinita", new Item.Settings());
     public static final Item LINGOTE_SANGUINITA = register("lingote_sanguinita", new Item.Settings());

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [ "FFF", "FFF", "FFF" ],
+  "key": { "F": { "item": "grimbralabismo:fragmento_dilitio" } },
+  "result": { "id": "grimbralabismo:lingote_dilitio", "count": 1 }
+}
