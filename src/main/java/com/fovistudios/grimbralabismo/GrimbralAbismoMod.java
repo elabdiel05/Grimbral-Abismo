@@ -3,6 +3,7 @@ package com.fovistudios.grimbralabismo;
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
 import com.fovistudios.grimbralabismo.command.GrimbralCommands;
 import com.fovistudios.grimbralabismo.item.GrimbralArmorMaterials;
+import com.fovistudios.grimbralabismo.effect.GrimbralStatusEffects;
 import com.fovistudios.grimbralabismo.item.GrimbralItems;
 import com.fovistudios.grimbralabismo.world.GrimbralWorldGen;
 import net.fabricmc.api.ModInitializer;
@@ -42,6 +43,7 @@ public class GrimbralAbismoMod implements ModInitializer {
     @Override
     public void onInitialize() {
         GrimbralArmorMaterials.init();
+        GrimbralStatusEffects.init();
         GrimbralItems.init();
         GrimbralBlocks.init();
         GrimbralWorldGen.init();
