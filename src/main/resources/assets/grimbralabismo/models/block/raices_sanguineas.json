@@ -1,4 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": { "all": "grimbralabismo:block/raices_sanguineas" }
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "grimbralabismo:block/raices_sanguineas"
+  }
 }

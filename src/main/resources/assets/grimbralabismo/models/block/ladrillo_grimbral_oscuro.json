@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
-  "textures": { "all": "grimbralabismo:block/ladrillo_grimbral_oscuro" }
+  "textures": {
+    "all": "grimbralabismo:block/ladrillo_grimbral_oscuro"
+  }
 }

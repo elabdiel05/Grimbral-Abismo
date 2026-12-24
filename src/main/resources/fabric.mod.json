@@ -3,10 +3,13 @@
   "id": "grimbralabismo",
   "version": "${version}",
   "name": "Grimbral: El Abismo",
-  "description": "Biomas de Sangre y Corrupcion debajo de la bedrock (Y=-256), Fragmento de Corazon y mecanicas de evento para FoviStudios.",
+  "description": "Armadura 3D de Sangre Coagulada, Yunque de Dilitio con hitbox real, Plantillas de mejora, Árboles Grimbral y Podrido, y Ácido del Abismo.",
   "authors": [
     "FoviStudios"
   ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/grimbralabismo/textures/item/plantilla_sangre_coagulada.png",
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -20,7 +23,7 @@
     "grimbralabismo.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16.0",
+    "fabricloader": ">=0.16.9",
     "minecraft": "~1.21.1",
     "java": ">=21",
     "fabric-api": "*"

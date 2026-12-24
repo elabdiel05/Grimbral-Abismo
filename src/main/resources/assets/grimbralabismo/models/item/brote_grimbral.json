@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": { "layer0": "grimbralabismo:block/brote_grimbral" }
+  "textures": {
+    "layer0": "grimbralabismo:block/brote_grimbral"
+  }
 }

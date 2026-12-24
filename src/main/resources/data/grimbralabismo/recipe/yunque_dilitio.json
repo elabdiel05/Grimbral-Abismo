@@ -1,13 +1,17 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "DHD",
-    " D ",
-    "DDD"
+    "BBB",
+    " H ",
+    "HHH"
   ],
   "key": {
-    "H": { "item": "grimbralabismo:hierro_recalentado" },
-    "D": { "item": "grimbralabismo:bloque_dilitio" }
+    "B": {
+      "item": "grimbralabismo:bloque_dilitio"
+    },
+    "H": {
+      "item": "grimbralabismo:hierro_recalentado"
+    }
   },
   "result": {
     "id": "grimbralabismo:yunque_dilitio",

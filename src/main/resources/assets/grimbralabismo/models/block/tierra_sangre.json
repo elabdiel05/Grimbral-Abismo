@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
-  "textures": { "all": "grimbralabismo:block/tierra_sangre" }
+  "textures": {
+    "all": "grimbralabismo:block/tierra_sangre"
+  }
 }

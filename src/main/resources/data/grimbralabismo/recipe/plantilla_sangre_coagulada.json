@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RGR",
+    "RDR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "grimbralabismo:roca_sanguinea"
+    },
+    "G": {
+      "item": "grimbralabismo:gema_sangre"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:plantilla_sangre_coagulada",
+    "count": 1
+  }
+}

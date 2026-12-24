@@ -1,11 +1,11 @@
 {
-  "type": "minecraft:smelting",
+  "type": "minecraft:blasting",
   "ingredient": {
     "item": "minecraft:iron_block"
   },
   "result": {
     "id": "grimbralabismo:hierro_recalentado"
   },
-  "experience": 2.0,
-  "cookingtime": 1200
+  "experience": 1.5,
+  "cookingtime": 200
 }

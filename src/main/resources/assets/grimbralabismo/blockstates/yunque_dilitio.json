@@ -1,3 +1,19 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/yunque_dilitio" } }
+  "variants": {
+    "facing=north": {
+      "model": "grimbralabismo:block/yunque_dilitio"
+    },
+    "facing=east": {
+      "model": "grimbralabismo:block/yunque_dilitio",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "grimbralabismo:block/yunque_dilitio",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "grimbralabismo:block/yunque_dilitio",
+      "y": 270
+    }
+  }
 }

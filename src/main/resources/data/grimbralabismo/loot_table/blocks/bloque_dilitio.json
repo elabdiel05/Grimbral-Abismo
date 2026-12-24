@@ -1,4 +1,19 @@
 {
   "type": "minecraft:block",
-  "pools": [{ "rolls": 1, "entries": [{ "type": "minecraft:item", "name": "grimbralabismo:fragmento_dilitio", "functions": [{ "function": "minecraft:set_count", "count": 4 }] }] }]
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "grimbralabismo:bloque_dilitio"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
 }

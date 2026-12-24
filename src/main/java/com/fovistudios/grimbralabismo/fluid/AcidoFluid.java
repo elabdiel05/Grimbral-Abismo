@@ -1,6 +1,7 @@
 package com.fovistudios.grimbralabismo.fluid;
 
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
+import com.fovistudios.grimbralabismo.item.GrimbralItems;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
@@ -8,7 +9,6 @@ import net.minecraft.fluid.FlowableFluid;
 import net.minecraft.fluid.Fluid;
 import net.minecraft.fluid.FluidState;
 import net.minecraft.item.Item;
-import net.minecraft.item.Items;
 import net.minecraft.state.StateManager;
 import net.minecraft.state.property.Properties;
 import net.minecraft.util.math.BlockPos;
@@ -31,7 +31,7 @@ public abstract class AcidoFluid extends FlowableFluid {
 
     @Override
     public Item getBucketItem() {
-        return Items.AIR;
+        return GrimbralItems.CUBETA_ACIDO;
     }
 
     @Override
@@ -46,7 +46,7 @@ public abstract class AcidoFluid extends FlowableFluid {
     }
 
     @Override
-    protected int getFlowSpeed(WorldView world) {
+    protected int getMaxFlowDistance(WorldView world) {
         return 4;
     }
 
@@ -56,8 +56,13 @@ public abstract class AcidoFluid extends FlowableFluid {
     }
 
     @Override
+    protected boolean canBeReplacedWith(FluidState state, BlockView world, BlockPos pos, Fluid fluid, Direction direction) {
+        return false;
+    }
+
+    @Override
     public int getTickRate(WorldView world) {
-        return 3;
+        return 8;
     }
 
     @Override
@@ -68,11 +73,6 @@ public abstract class AcidoFluid extends FlowableFluid {
     @Override
     public boolean matchesType(Fluid fluid) {
         return fluid == getStill() || fluid == getFlowing();
-    }
-
-    @Override
-    protected boolean canBeReplacedWith(FluidState state, BlockView world, BlockPos pos, Fluid fluid, Direction direction) {
-        return false;
     }
 
     @Override

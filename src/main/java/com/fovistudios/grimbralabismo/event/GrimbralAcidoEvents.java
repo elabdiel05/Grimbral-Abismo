@@ -1,51 +1,41 @@
 package com.fovistudios.grimbralabismo.event;
 
-import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
 import com.fovistudios.grimbralabismo.effect.GrimbralStatusEffects;
-import com.fovistudios.grimbralabismo.fluid.GrimbralFluids;
-import net.fabricmc.fabric.api.event.player.UseItemCallback;
+import com.fovistudios.grimbralabismo.item.GrimbralItems;
+import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
-import net.minecraft.fluid.FluidState;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
-import net.minecraft.sound.SoundCategory;
-import net.minecraft.sound.SoundEvents;
-import net.minecraft.util.TypedActionResult;
-import net.minecraft.util.hit.BlockHitResult;
-import net.minecraft.util.hit.HitResult;
-import net.minecraft.util.math.Vec3d;
-import net.minecraft.world.RaycastContext;
+import net.minecraft.entity.effect.StatusEffects;
+import net.minecraft.server.network.ServerPlayerEntity;
 
-public class GrimbralAcidoEvents {
-    public static void init() {
-        UseItemCallback.EVENT.register((player, world, hand) -> {
-            ItemStack stack = player.getStackInHand(hand);
-            if (!stack.isOf(Items.BUCKET)) return TypedActionResult.pass(stack);
+public final class GrimbralAcidoEvents {
+    private static int tickCounter = 0;
 
-            Vec3d start = player.getEyePos();
-            Vec3d end = start.add(player.getRotationVec(1.0f).multiply(player.getBlockInteractionRange()));
-            BlockHitResult hit = world.raycast(new RaycastContext(
-                    start, end, RaycastContext.ShapeType.OUTLINE, RaycastContext.FluidHandling.ANY, player
-            ));
-            if (hit.getType() != HitResult.Type.BLOCK) return TypedActionResult.pass(stack);
-
-            FluidState fs = world.getFluidState(hit.getBlockPos());
-            boolean isAcid = world.getBlockState(hit.getBlockPos()).isOf(GrimbralBlocks.ACIDO)
-                    || fs.isOf(GrimbralFluids.STILL_ACIDO)
-                    || fs.isOf(GrimbralFluids.FLOWING_ACIDO);
-            if (!isAcid) return TypedActionResult.pass(stack);
-
-            if (!world.isClient) {
-                if (!player.getAbilities().creativeMode) {
-                    stack.decrement(1);
-                }
-                player.addStatusEffect(new StatusEffectInstance(GrimbralStatusEffects.SANGRADO, 160, 0));
-                player.addStatusEffect(new StatusEffectInstance(GrimbralStatusEffects.ACIDO, 160, 1));
-                player.addStatusEffect(new StatusEffectInstance(GrimbralStatusEffects.RADIACION, 240, 0));
-                world.playSound(null, player.getBlockPos(), SoundEvents.ENTITY_ITEM_BREAK, SoundCategory.PLAYERS, 1.0f, 0.7f);
-                world.playSound(null, player.getBlockPos(), SoundEvents.BLOCK_LAVA_EXTINGUISH, SoundCategory.BLOCKS, 1.0f, 1.4f);
+    public static void register() {
+        ServerPlayerEvents.COPY_FROM.register((oldPlayer, newPlayer, alive) -> {
+            if (!alive && oldPlayer.hasStatusEffect(GrimbralStatusEffects.LIGAMENTO_ALMA)) {
+                newPlayer.getInventory().clone(oldPlayer.getInventory());
             }
-            return TypedActionResult.success(stack, world.isClient());
         });
+
+        ServerTickEvents.END_SERVER_TICK.register(server -> {
+            tickCounter++;
+            if (tickCounter % 20 != 0) return;
+            for (ServerPlayerEntity player : server.getPlayerManager().getPlayerList()) {
+                if (hasFullBloodArmor(player)) {
+                    player.removeStatusEffect(GrimbralStatusEffects.SANGRADO);
+                    player.removeStatusEffect(GrimbralStatusEffects.RADIACION);
+                    player.addStatusEffect(new StatusEffectInstance(StatusEffects.RESISTANCE, 60, 0, true, false));
+                }
+            }
+        });
+    }
+
+    public static boolean hasFullBloodArmor(ServerPlayerEntity player) {
+        return player.getEquippedStack(EquipmentSlot.HEAD).isOf(GrimbralItems.CASCO_SANGRE)
+                && player.getEquippedStack(EquipmentSlot.CHEST).isOf(GrimbralItems.PETO_SANGRE)
+                && player.getEquippedStack(EquipmentSlot.LEGS).isOf(GrimbralItems.GREBAS_SANGRE)
+                && player.getEquippedStack(EquipmentSlot.FEET).isOf(GrimbralItems.BOTAS_SANGRE);
     }
 }

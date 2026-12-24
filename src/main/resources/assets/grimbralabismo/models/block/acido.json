@@ -1,4 +1,5 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": { "all": "grimbralabismo:block/acido" }
+  "textures": {
+    "particle": "grimbralabismo:block/acido_still"
+  }
 }

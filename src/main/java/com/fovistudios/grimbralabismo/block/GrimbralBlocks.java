@@ -3,98 +3,192 @@ package com.fovistudios.grimbralabismo.block;
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
 import com.fovistudios.grimbralabismo.fluid.GrimbralFluids;
 import com.fovistudios.grimbralabismo.item.GrimbralItems;
+import com.fovistudios.grimbralabismo.world.GrimbralWorldGen;
 import net.minecraft.block.AbstractBlock;
-import net.minecraft.block.AmethystClusterBlock;
 import net.minecraft.block.Block;
+import net.minecraft.block.Blocks;
+import net.minecraft.block.ColoredFallingBlock;
+import net.minecraft.block.LeavesBlock;
+import net.minecraft.block.MapColor;
 import net.minecraft.block.PillarBlock;
+import net.minecraft.block.RootsBlock;
 import net.minecraft.block.piston.PistonBehavior;
-import net.minecraft.item.BlockItem;
-import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.sound.BlockSoundGroup;
+import net.minecraft.util.ColorCode;
 import net.minecraft.util.Identifier;
 
-import java.util.ArrayList;
-import java.util.List;
+public final class GrimbralBlocks {
+    public static final Block YUNQUE_DILITIO = registerBlock("yunque_dilitio",
+            new YunqueDilitioBlock(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.LIME)
+                    .requiresTool()
+                    .strength(8.0f, 1200.0f)
+                    .sounds(BlockSoundGroup.ANVIL)
+                    .luminance(s -> 9)
+                    .nonOpaque()
+                    .pistonBehavior(PistonBehavior.BLOCK)));
 
-public class GrimbralBlocks {
-    public static final List<Block> ALL_BLOCKS = new ArrayList<>();
+    public static final Block BLOQUE_DILITIO = registerBlock("bloque_dilitio",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.EMERALD_GREEN)
+                    .requiresTool()
+                    .strength(6.0f, 12.0f)
+                    .sounds(BlockSoundGroup.AMETHYST_BLOCK)
+                    .luminance(s -> 11)));
 
-    // --- Bioma de Sangre ---
-    public static final Block TIERRA_SANGRE = register("tierra_sangre", props(1.8f, 3.5f, BlockSoundGroup.MUD));
-    public static final Block ROCA_SANGUINEA = register("roca_sanguinea", props(5.0f, 10.0f, BlockSoundGroup.DEEPSLATE));
-    public static final Block BLOQUE_SANGRE_COAGULADA = register("bloque_sangre_coagulada", props(6.0f, 12.0f, BlockSoundGroup.NETHER_WART));
-    public static final Block VENAS_GRIMBRAL = register("venas_grimbral", props(2.5f, 5.0f, BlockSoundGroup.NETHER_WART));
-    public static final Block HUESO_SANGUINEO = register("hueso_sanguineo", props(4.0f, 8.0f, BlockSoundGroup.BONE));
-    public static final Block TRONCO_GRIMBRAL = register("tronco_grimbral", new PillarBlock(props(4.0f, 6.0f, BlockSoundGroup.NETHER_WOOD)));
-    public static final Block TABLONES_GRIMBRAL = register("tablones_grimbral", props(3.5f, 6.0f, BlockSoundGroup.NETHER_WOOD));
-    public static final Block HOJAS_SANGUINEAS = register("hojas_sanguineas", props(0.5f, 1.0f, BlockSoundGroup.GRASS).nonOpaque());
-    public static final Block BROTE_GRIMBRAL = register("brote_grimbral", props(0.2f, 0.2f, BlockSoundGroup.GRASS).noCollision().nonOpaque());
-
-    // --- Bioma de Corrupcion ---
-    public static final Block TIERRA_CENIZA = register("tierra_ceniza", props(1.5f, 3.0f, BlockSoundGroup.GRAVEL));
-    public static final Block ROCA_PROFUNDA_GRIMBRAL = register("roca_profunda_grimbral", props(12.0f, 1200.0f, BlockSoundGroup.DEEPSLATE));
-    public static final Block GRAVA_OSEA = register("grava_osea", props(1.8f, 3.0f, BlockSoundGroup.BONE));
-    public static final Block RAICES_SANGUINEAS = register("raices_sanguineas", props(3.0f, 5.0f, BlockSoundGroup.NETHER_WART));
-    public static final Block TRONCO_PODRIDO = register("tronco_podrido", new PillarBlock(props(3.5f, 5.0f, BlockSoundGroup.NETHER_WOOD)));
-    public static final Block TABLONES_PODRIDOS = register("tablones_podridos", props(3.0f, 5.0f, BlockSoundGroup.NETHER_WOOD));
-    public static final Block HOJAS_CENIZA = register("hojas_ceniza", props(0.5f, 1.0f, BlockSoundGroup.GRASS).nonOpaque());
-    public static final Block BROTE_PODRIDO = register("brote_podrido", props(0.2f, 0.2f, BlockSoundGroup.GRASS).noCollision().nonOpaque());
-
-    // --- Ruinas, Dilitio y Altar del Corazon ---
-    public static final Block LADRILLO_GRIMBRAL_OSCURO = register("ladrillo_grimbral_oscuro", props(8.0f, 24.0f, BlockSoundGroup.DEEPSLATE_BRICKS));
-    public static final Block BALDOSA_GRIMBRAL = register("baldosa_grimbral", props(6.0f, 18.0f, BlockSoundGroup.DEEPSLATE_TILES));
-    public static final Block HIERRO_RECALENTADO = register("hierro_recalentado", props(9.0f, 30.0f, BlockSoundGroup.METAL).luminance(s -> 6));
-    public static final Block BLOQUE_DILITIO = register("bloque_dilitio", props(8.0f, 20.0f, BlockSoundGroup.AMETHYST_BLOCK).luminance(s -> 12));
-    public static final Block ROCA_ANTI_ACIDO = register("roca_anti_acido", props(18.0f, 1800.0f, BlockSoundGroup.DEEPSLATE));
-    public static final Block ACIDO = register("acido", new AcidoBlock(
-            GrimbralFluids.STILL_ACIDO,
-            AbstractBlock.Settings.create()
-                    .replaceable()
-                    .noCollision()
-                    .strength(100.0f)
-                    .pistonBehavior(PistonBehavior.DESTROY)
-                    .dropsNothing()
-                    .liquid()
+    public static final Block CRISTAL_DILITIO = registerBlock("cristal_dilitio",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.LIME)
+                    .requiresTool()
+                    .strength(4.5f, 6.0f)
+                    .sounds(BlockSoundGroup.AMETHYST_CLUSTER)
                     .luminance(s -> 10)
-                    .sounds(BlockSoundGroup.SLIME)
-    ));
-    public static final Block YUNQUE_DILITIO = register("yunque_dilitio", new YunqueDilitioBlock(props(10.0f, 1200.0f, BlockSoundGroup.ANVIL).luminance(s -> 5).nonOpaque()));
-    public static final Block CRISTAL_DILITIO = register("cristal_dilitio",
-            new AmethystClusterBlock(7.0f, 3.0f, props(3.0f, 6.0f, BlockSoundGroup.AMETHYST_CLUSTER).luminance(s -> 10).nonOpaque()));
-    public static final Block ALTAR_CORAZON = register("altar_corazon", props(15.0f, 1200.0f, BlockSoundGroup.DEEPSLATE_BRICKS).luminance(s -> 8).nonOpaque());
+                    .nonOpaque()));
 
-    // --- Frutas colgantes (4 fases: age 0..3) ---
-    public static final Block CULTIVO_MANZANA_SANGRIENTA = registerBlockOnly("cultivo_manzana_sangrienta",
-            new GrimbralFruitBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.GRASS).nonOpaque(),
-                    () -> GrimbralItems.MANZANA_SANGRIENTA,
+    public static final Block HIERRO_RECALENTADO = registerBlock("hierro_recalentado",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.ORANGE)
+                    .requiresTool()
+                    .strength(5.5f, 8.0f)
+                    .sounds(BlockSoundGroup.METAL)
+                    .luminance(s -> 8)));
+
+    public static final Block ACIDO = registerBlock("acido",
+            new AcidoBlock(GrimbralFluids.STILL_ACIDO,
+                    AbstractBlock.Settings.copy(Blocks.WATER)
+                            .mapColor(MapColor.LIME)
+                            .luminance(s -> 9)));
+
+    public static final Block ROCA_ANTI_ACIDO = registerBlock("roca_anti_acido",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DEEPSLATE_GRAY)
+                    .requiresTool()
+                    .strength(5.0f, 20.0f)
+                    .sounds(BlockSoundGroup.BASALT)));
+
+    public static final Block BLOQUE_SANGRE_COAGULADA = registerBlock("bloque_sangre_coagulada",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DARK_RED)
+                    .requiresTool()
+                    .strength(4.5f, 9.0f)
+                    .sounds(BlockSoundGroup.NETHER_WART)
+                    .luminance(s -> 5)));
+
+    public static final Block TIERRA_SANGRE = registerBlock("tierra_sangre",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DARK_RED)
+                    .strength(0.6f)
+                    .sounds(BlockSoundGroup.ROOTED_DIRT)));
+
+    public static final Block ROCA_SANGUINEA = registerBlock("roca_sanguinea",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DARK_CRIMSON)
+                    .requiresTool()
+                    .strength(2.5f, 6.0f)
+                    .sounds(BlockSoundGroup.STONE)));
+
+    public static final Block VENAS_GRIMBRAL = registerBlock("venas_grimbral",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.BRIGHT_RED)
+                    .requiresTool()
+                    .strength(3.8f, 6.0f)
+                    .sounds(BlockSoundGroup.NETHER_ORE)
+                    .luminance(s -> 6)));
+
+    public static final Block TRONCO_GRIMBRAL = registerBlock("tronco_grimbral",
+            new PillarBlock(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DARK_CRIMSON)
+                    .strength(2.2f)
+                    .sounds(BlockSoundGroup.WOOD)
+                    .burnable()));
+
+    public static final Block TABLONES_GRIMBRAL = registerBlock("tablones_grimbral",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DARK_CRIMSON)
+                    .strength(2.0f, 3.0f)
+                    .sounds(BlockSoundGroup.WOOD)
+                    .burnable()));
+
+    public static final Block HOJAS_SANGUINEAS = registerBlock("hojas_sanguineas",
+            new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)
+                    .mapColor(MapColor.BRIGHT_RED)
+                    .luminance(s -> 3)));
+
+    public static final Block BROTE_GRIMBRAL = registerBlock("brote_grimbral",
+            new GrimbralSaplingBlock(GrimbralWorldGen.GRIMBRAL_SAPLING_GENERATOR,
+                    AbstractBlock.Settings.copy(Blocks.OAK_SAPLING).mapColor(MapColor.BRIGHT_RED)));
+
+    public static final Block TIERRA_CENIZA = registerBlock("tierra_ceniza",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.GRAY)
+                    .strength(0.55f)
+                    .sounds(BlockSoundGroup.GRAVEL)));
+
+    public static final Block ROCA_PROFUNDA_GRIMBRAL = registerBlock("roca_profunda_grimbral",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.BLACK)
+                    .requiresTool()
+                    .strength(4.0f, 8.0f)
+                    .sounds(BlockSoundGroup.DEEPSLATE)));
+
+    public static final Block GRAVA_OSEA = registerBlock("grava_osea",
+            new ColoredFallingBlock(new ColorCode(0x524858),
+                    AbstractBlock.Settings.create()
+                            .mapColor(MapColor.STONE_GRAY)
+                            .strength(0.7f)
+                            .sounds(BlockSoundGroup.GRAVEL)));
+
+    public static final Block RAICES_SANGUINEAS = registerBlock("raices_sanguineas",
+            new RootsBlock(AbstractBlock.Settings.copy(Blocks.CRIMSON_ROOTS).mapColor(MapColor.BRIGHT_RED)));
+
+    public static final Block TRONCO_PODRIDO = registerBlock("tronco_podrido",
+            new PillarBlock(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(1.8f)
+                    .sounds(BlockSoundGroup.WOOD)));
+
+    public static final Block TABLONES_PODRIDOS = registerBlock("tablones_podridos",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.TERRACOTTA_GRAY)
+                    .strength(1.8f, 2.5f)
+                    .sounds(BlockSoundGroup.WOOD)));
+
+    public static final Block HOJAS_CENIZA = registerBlock("hojas_ceniza",
+            new LeavesBlock(AbstractBlock.Settings.copy(Blocks.OAK_LEAVES)
+                    .mapColor(MapColor.GRAY)));
+
+    public static final Block BROTE_PODRIDO = registerBlock("brote_podrido",
+            new GrimbralSaplingBlock(GrimbralWorldGen.PODRIDO_SAPLING_GENERATOR,
+                    AbstractBlock.Settings.copy(Blocks.OAK_SAPLING).mapColor(MapColor.GRAY)));
+
+    public static final Block LADRILLO_GRIMBRAL_OSCURO = registerBlock("ladrillo_grimbral_oscuro",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DEEPSLATE_GRAY)
+                    .requiresTool()
+                    .strength(3.5f, 9.0f)
+                    .sounds(BlockSoundGroup.NETHER_BRICKS)));
+
+    public static final Block BALDOSA_GRIMBRAL = registerBlock("baldosa_grimbral",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.DEEPSLATE_GRAY)
+                    .requiresTool()
+                    .strength(3.2f, 8.0f)
+                    .sounds(BlockSoundGroup.POLISHED_DEEPSLATE)));
+
+    public static final Block CULTIVO_MANZANA_SANGRIENTA = registerBlock("cultivo_manzana_sangrienta",
+            new GrimbralFruitBlock(AbstractBlock.Settings.copy(Blocks.WHEAT).mapColor(MapColor.BRIGHT_RED),
                     () -> GrimbralItems.SEMILLA_MANZANA_SANGRIENTA));
-    public static final Block CULTIVO_ARANDANO_OSCURO = registerBlockOnly("cultivo_arandano_oscuro",
-            new GrimbralFruitBlock(AbstractBlock.Settings.create().noCollision().ticksRandomly().strength(0.2f).sounds(BlockSoundGroup.GRASS).nonOpaque().luminance(s -> s.get(GrimbralFruitBlock.AGE) == 3 ? 6 : 0),
-                    () -> GrimbralItems.ARANDANO_OSCURO,
+
+    public static final Block CULTIVO_ARANDANO_OSCURO = registerBlock("cultivo_arandano_oscuro",
+            new GrimbralFruitBlock(AbstractBlock.Settings.copy(Blocks.WHEAT).mapColor(MapColor.PURPLE),
                     () -> GrimbralItems.SEMILLA_ARANDANO_OSCURO));
 
-    private static AbstractBlock.Settings props(float strength, float resistance, BlockSoundGroup sound) {
-        return AbstractBlock.Settings.create().strength(strength, resistance).sounds(sound).requiresTool();
+    private static Block registerBlock(String name, Block block) {
+        return Registry.register(Registries.BLOCK, Identifier.of(GrimbralAbismoMod.MOD_ID, name), block);
     }
 
-    private static Block register(String name, AbstractBlock.Settings settings) {
-        return register(name, new Block(settings));
-    }
-
-    private static Block register(String name, Block block) {
-        Identifier id = Identifier.of(GrimbralAbismoMod.MOD_ID, name);
-        Registry.register(Registries.ITEM, id, new BlockItem(block, new Item.Settings()));
-        ALL_BLOCKS.add(block);
-        return Registry.register(Registries.BLOCK, id, block);
-    }
-
-    private static Block registerBlockOnly(String name, Block block) {
-        Identifier id = Identifier.of(GrimbralAbismoMod.MOD_ID, name);
-        return Registry.register(Registries.BLOCK, id, block);
-    }
-
-    public static void init() {
+    public static void register() {
     }
 }

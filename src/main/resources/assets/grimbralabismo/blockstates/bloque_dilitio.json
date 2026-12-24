@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/bloque_dilitio" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/bloque_dilitio"
+    }
+  }
 }

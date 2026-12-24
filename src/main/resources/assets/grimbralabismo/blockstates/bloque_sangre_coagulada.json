@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/bloque_sangre_coagulada" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/bloque_sangre_coagulada"
+    }
+  }
 }

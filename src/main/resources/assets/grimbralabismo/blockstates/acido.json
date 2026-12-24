@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/acido" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/acido"
+    }
+  }
 }

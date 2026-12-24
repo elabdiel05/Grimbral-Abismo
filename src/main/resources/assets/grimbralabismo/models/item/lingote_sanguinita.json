@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": { "layer0": "grimbralabismo:item/lingote_sanguinita" }
+  "textures": {
+    "layer0": "grimbralabismo:item/lingote_sanguinita"
+  }
 }

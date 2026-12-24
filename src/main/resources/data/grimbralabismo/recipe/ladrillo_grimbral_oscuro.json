@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RR",
+    "RR"
+  ],
+  "key": {
+    "R": {
+      "item": "grimbralabismo:roca_profunda_grimbral"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:ladrillo_grimbral_oscuro",
+    "count": 4
+  }
+}

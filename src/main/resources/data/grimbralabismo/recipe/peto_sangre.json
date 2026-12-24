@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "template": { "item": "grimbralabismo:plantilla_dilitio" },
-  "base": { "item": "minecraft:diamond_chestplate" },
-  "addition": { "item": "grimbralabismo:lingote_coagulado" },
-  "result": { "id": "grimbralabismo:peto_sangre" }
-}

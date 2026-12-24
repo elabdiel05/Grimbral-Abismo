@@ -1,8 +1,16 @@
 {
   "variants": {
-    "age=0": { "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage0" },
-    "age=1": { "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage1" },
-    "age=2": { "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage2" },
-    "age=3": { "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage3" }
+    "age=0": {
+      "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage0"
+    },
+    "age=1": {
+      "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage1"
+    },
+    "age=2": {
+      "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage2"
+    },
+    "age=3": {
+      "model": "grimbralabismo:block/cultivo_arandano_oscuro_stage3"
+    }
   }
 }

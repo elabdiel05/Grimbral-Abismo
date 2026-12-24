@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/ladrillo_grimbral_oscuro" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/ladrillo_grimbral_oscuro"
+    }
+  }
 }

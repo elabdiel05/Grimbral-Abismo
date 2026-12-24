@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:block/cross",
-  "textures": { "cross": "grimbralabismo:block/brote_podrido" }
+  "textures": {
+    "cross": "grimbralabismo:block/brote_podrido"
+  }
 }

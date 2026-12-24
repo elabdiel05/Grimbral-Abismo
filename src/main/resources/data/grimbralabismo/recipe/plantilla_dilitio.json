@@ -1,15 +1,20 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "LSL",
-    "DMD",
-    "LSL"
+    "RFR",
+    "RDR",
+    "RRR"
   ],
   "key": {
-    "L": { "item": "grimbralabismo:ladrillo_grimbral_oscuro" },
-    "S": { "item": "grimbralabismo:pepita_sanguinita" },
-    "D": { "item": "grimbralabismo:lingote_dilitio" },
-    "M": { "item": "grimbralabismo:molde_armadura" }
+    "R": {
+      "item": "grimbralabismo:roca_anti_acido"
+    },
+    "F": {
+      "item": "grimbralabismo:fragmento_dilitio"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
   },
   "result": {
     "id": "grimbralabismo:plantilla_dilitio",

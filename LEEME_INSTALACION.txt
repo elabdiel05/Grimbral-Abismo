@@ -1,0 +1,19 @@
+GRIMBRAL: EL ABISMO (Minecraft 1.21.1 · Fabric · FoviStudios)
+===========================================================
+
+1. Copia el contenido de esta carpeta dentro de tu repo Grimbral-Abismo (reemplaza src/ y archivos raíz).
+   IMPORTANTE: Si tenías archivos viejos de molde_*, altar_corazon o hueso_sanguineo, bórralos antes de subir.
+2. En PowerShell dentro del repo:
+     git add -A
+     git commit -m "Grimbral Abismo v1.0.0: Yunque real, plantillas, bloque dilitio vivo, arboles y armadura 3D"
+     git push
+3. GitHub Actions compila con JDK 21 + Gradle 8.11.1 y te deja el JAR en Actions -> Artifacts -> grimbral-abismo-jar.
+
+Recetas del Yunque de Dilitio:
+- Casco/Peto/Grebas/Botas de Diamante + Lingote de Sangre Coagulada + Plantilla de Sangre Coagulada -> Armadura de Sangre
+- Espada/Pico/Hacha/Pala/Azada de Diamante + Lingote de Dilitio + Plantilla de Dilitio -> Arsenal de Dilitio
+- Renombrar: cualquier ítem en la casilla Base + escribir nombre arriba
+
+Comandos (OP 2):
+- /grimbral kit     -> Entrega el Yunque de Dilitio, Plantillas, Lingotes y sets de Diamante para probar
+- /grimbral efectos -> Limpia efectos de estado del mod

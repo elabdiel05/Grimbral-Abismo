@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/tablones_grimbral" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/tablones_grimbral"
+    }
+  }
 }

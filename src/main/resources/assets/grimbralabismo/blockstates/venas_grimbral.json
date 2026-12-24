@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/venas_grimbral" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/venas_grimbral"
+    }
+  }
 }

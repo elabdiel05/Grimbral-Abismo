@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": { "layer0": "grimbralabismo:block/cristal_dilitio" }
+  "textures": {
+    "layer0": "grimbralabismo:block/cristal_dilitio"
+  }
 }

@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
-  "textures": { "all": "grimbralabismo:block/hierro_recalentado" }
+  "textures": {
+    "all": "grimbralabismo:block/hierro_recalentado"
+  }
 }

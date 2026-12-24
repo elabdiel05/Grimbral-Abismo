@@ -1,9 +1,21 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    { "item": "grimbralabismo:corazon_roto" },
-    { "item": "grimbralabismo:gema_sangre" }
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GCG",
+    "CRC",
+    "GCG"
   ],
+  "key": {
+    "G": {
+      "item": "grimbralabismo:gema_sangre"
+    },
+    "C": {
+      "item": "grimbralabismo:lingote_coagulado"
+    },
+    "R": {
+      "item": "grimbralabismo:corazon_roto"
+    }
+  },
   "result": {
     "id": "grimbralabismo:fragmento_corazon",
     "count": 1

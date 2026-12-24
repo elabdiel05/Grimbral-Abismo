@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/tablones_podridos" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/tablones_podridos"
+    }
+  }
 }

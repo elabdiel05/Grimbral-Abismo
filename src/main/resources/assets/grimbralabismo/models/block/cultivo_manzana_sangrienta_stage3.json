@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:block/cross",
-  "textures": { "cross": "grimbralabismo:block/cultivo_manzana_sangrienta_stage3" }
+  "textures": {
+    "cross": "grimbralabismo:block/cultivo_manzana_sangrienta_stage3"
+  }
 }

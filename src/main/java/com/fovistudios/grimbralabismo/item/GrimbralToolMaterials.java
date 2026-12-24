@@ -6,44 +6,26 @@ import net.minecraft.recipe.Ingredient;
 import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.registry.tag.TagKey;
 
-import java.util.function.Supplier;
-
 public enum GrimbralToolMaterials implements ToolMaterial {
-    DILITIO(
-            BlockTags.INCORRECT_FOR_NETHERITE_TOOL,
-            2400,
-            10.5f,
-            5.0f,
-            18,
-            () -> Ingredient.ofItems(GrimbralItems.LINGOTE_DILITIO)
-    );
+    DILITIO(2600, 11.0f, 5.0f, BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 20);
 
-    private final TagKey<Block> inverseTag;
-    private final int itemDurability;
+    private final int durability;
     private final float miningSpeed;
     private final float attackDamage;
+    private final TagKey<Block> inverseTag;
     private final int enchantability;
-    private final Supplier<Ingredient> repairIngredient;
 
-    GrimbralToolMaterials(
-            TagKey<Block> inverseTag,
-            int itemDurability,
-            float miningSpeed,
-            float attackDamage,
-            int enchantability,
-            Supplier<Ingredient> repairIngredient
-    ) {
-        this.inverseTag = inverseTag;
-        this.itemDurability = itemDurability;
+    GrimbralToolMaterials(int durability, float miningSpeed, float attackDamage, TagKey<Block> inverseTag, int enchantability) {
+        this.durability = durability;
         this.miningSpeed = miningSpeed;
         this.attackDamage = attackDamage;
+        this.inverseTag = inverseTag;
         this.enchantability = enchantability;
-        this.repairIngredient = repairIngredient;
     }
 
     @Override
     public int getDurability() {
-        return this.itemDurability;
+        return this.durability;
     }
 
     @Override
@@ -68,6 +50,6 @@ public enum GrimbralToolMaterials implements ToolMaterial {
 
     @Override
     public Ingredient getRepairIngredient() {
-        return this.repairIngredient.get();
+        return Ingredient.ofItems(GrimbralItems.LINGOTE_DILITIO);
     }
 }

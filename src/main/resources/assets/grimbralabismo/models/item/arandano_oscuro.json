@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": { "layer0": "grimbralabismo:item/arandano_oscuro" }
+  "textures": {
+    "layer0": "grimbralabismo:item/arandano_oscuro"
+  }
 }

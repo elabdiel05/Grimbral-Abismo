@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "key": {
+    "L": {
+      "item": "grimbralabismo:ladrillo_grimbral_oscuro"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:baldosa_grimbral",
+    "count": 4
+  }
+}

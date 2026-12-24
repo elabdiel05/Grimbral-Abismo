@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "template": { "item": "grimbralabismo:plantilla_dilitio" },
-  "base": { "item": "minecraft:diamond_pickaxe" },
-  "addition": { "item": "grimbralabismo:molde_pico" },
-  "result": { "id": "grimbralabismo:pico_dilitio" }
-}

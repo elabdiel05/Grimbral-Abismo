@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "grimbralabismo:bloque_dilitio"
+    }
+  ],
+  "result": {
+    "id": "grimbralabismo:lingote_dilitio",
+    "count": 9
+  }
+}

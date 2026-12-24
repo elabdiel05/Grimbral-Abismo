@@ -1,4 +1,42 @@
 {
   "parent": "minecraft:item/handheld",
-  "textures": { "layer0": "grimbralabismo:item/pico_dilitio" }
+  "textures": {
+    "layer0": "grimbralabismo:item/pico_dilitio"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        55
+      ],
+      "translation": [
+        0,
+        4.5,
+        0.5
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -55
+      ],
+      "translation": [
+        0,
+        4.5,
+        0.5
+      ],
+      "scale": [
+        1.1,
+        1.1,
+        1.0
+      ]
+    }
+  }
 }

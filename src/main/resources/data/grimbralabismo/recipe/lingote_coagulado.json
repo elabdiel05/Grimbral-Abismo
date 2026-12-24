@@ -1,13 +1,20 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "DSD",
-    "S S",
-    "DSD"
+    "GSG",
+    "SDS",
+    "GSG"
   ],
   "key": {
-    "D": { "item": "grimbralabismo:lingote_dilitio" },
-    "S": { "item": "grimbralabismo:lingote_sanguinita" }
+    "G": {
+      "item": "grimbralabismo:gema_sangre"
+    },
+    "S": {
+      "item": "grimbralabismo:lingote_sanguinita"
+    },
+    "D": {
+      "item": "grimbralabismo:lingote_dilitio"
+    }
   },
   "result": {
     "id": "grimbralabismo:lingote_coagulado",

@@ -1,3 +1,7 @@
 {
-  "variants": { "": { "model": "grimbralabismo:block/roca_sanguinea" } }
+  "variants": {
+    "": {
+      "model": "grimbralabismo:block/roca_sanguinea"
+    }
+  }
 }

@@ -1,4 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": { "layer0": "grimbralabismo:item/corazon_roto" }
+  "textures": {
+    "layer0": "grimbralabismo:item/corazon_roto"
+  }
 }

@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "template": { "item": "grimbralabismo:plantilla_dilitio" },
-  "base": { "item": "minecraft:diamond_sword" },
-  "addition": { "item": "grimbralabismo:molde_espada" },
-  "result": { "id": "grimbralabismo:espada_dilitio" }
-}

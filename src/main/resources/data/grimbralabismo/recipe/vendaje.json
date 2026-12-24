@@ -1,14 +1,17 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "PPP",
-    "WSW",
-    "PPP"
+    " P ",
+    "RPR",
+    " P "
   ],
   "key": {
-    "P": { "item": "minecraft:paper" },
-    "W": { "item": "minecraft:white_wool" },
-    "S": { "item": "grimbralabismo:pepita_sanguinita" }
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "R": {
+      "item": "grimbralabismo:gema_sangre"
+    }
   },
   "result": {
     "id": "grimbralabismo:vendaje",
