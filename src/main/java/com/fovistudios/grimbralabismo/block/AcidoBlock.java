@@ -19,7 +19,10 @@ public class AcidoBlock extends FluidBlock {
     protected void onEntityCollision(BlockState state, World world, BlockPos pos, Entity entity) {
         super.onEntityCollision(state, world, pos, entity);
         if (!world.isClient() && entity instanceof LivingEntity living) {
-            living.addStatusEffect(new StatusEffectInstance(GrimbralStatusEffects.ACIDO, 100, 0));
+            StatusEffectInstance currentAcido = living.getStatusEffect(GrimbralStatusEffects.ACIDO);
+            if (currentAcido == null || currentAcido.getDuration() <= 10) {
+                living.addStatusEffect(new StatusEffectInstance(GrimbralStatusEffects.ACIDO, 100, 0));
+            }
         }
     }
 }

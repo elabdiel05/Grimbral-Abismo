@@ -1,5 +1,8 @@
 package com.fovistudios.grimbralabismo.block;
 
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.registry.Registries;
+
 import com.mojang.serialization.MapCodec;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -17,6 +20,11 @@ import net.minecraft.world.BlockView;
 import java.util.function.Supplier;
 
 public class GrimbralFruitBlock extends CropBlock {
+    public static final MapCodec<GrimbralFruitBlock> CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
+            createSettingsCodec(),
+            Registries.ITEM.getCodec().fieldOf("seed").forGetter(block -> block.seedSupplier.get())
+    ).apply(instance, (settings, item) -> new GrimbralFruitBlock(settings, () -> item)));
+
     public static final IntProperty AGE = Properties.AGE_3;
     private final Supplier<Item> seedSupplier;
 
@@ -27,7 +35,7 @@ public class GrimbralFruitBlock extends CropBlock {
 
     @Override
     public MapCodec<? extends CropBlock> getCodec() {
-        return CropBlock.CODEC;
+        return CODEC;
     }
 
     @Override

@@ -9,7 +9,7 @@
   ],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/grimbralabismo/textures/item/plantilla_sangre_coagulada.png",
+  "icon": "assets/grimbralabismo/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
