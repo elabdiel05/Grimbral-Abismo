@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "grimbralabismo:botas_sangre",
+                   "grimbralabismo:casco_sangre",
+                   "grimbralabismo:grebas_sangre",
+                   "grimbralabismo:peto_sangre"
+               ]
+}

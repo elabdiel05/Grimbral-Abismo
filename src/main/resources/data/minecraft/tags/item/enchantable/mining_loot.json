@@ -1,0 +1,9 @@
+{
+    "replace":  false,
+    "values":  [
+                   "grimbralabismo:azada_dilitio",
+                   "grimbralabismo:hacha_dilitio",
+                   "grimbralabismo:pala_dilitio",
+                   "grimbralabismo:pico_dilitio"
+               ]
+}

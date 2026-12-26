@@ -1,4 +1,8 @@
 package com.fovistudios.grimbralabismo.world;
+import net.minecraft.world.gen.feature.Feature;
+import net.minecraft.world.gen.feature.DefaultFeatureConfig;
+import net.minecraft.registry.Registry;
+import net.minecraft.registry.Registries;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
@@ -14,6 +18,13 @@ import net.minecraft.world.gen.feature.PlacedFeature;
 import java.util.Optional;
 
 public final class GrimbralWorldGen {
+    public static final Feature<DefaultFeatureConfig> CRISTAL_DILITIO_FEATURE =
+        Registry.register(
+            Registries.FEATURE,
+            Identifier.of("grimbralabismo", "cristal_dilitio"),
+            new CristalDilitioFeature(DefaultFeatureConfig.CODEC)
+        );
+
     public static final RegistryKey<ConfiguredFeature<?, ?>> ARBOL_GRIMBRAL_KEY = RegistryKey.of(
             RegistryKeys.CONFIGURED_FEATURE, Identifier.of(GrimbralAbismoMod.MOD_ID, "arbol_grimbral"));
     public static final RegistryKey<ConfiguredFeature<?, ?>> ARBOL_PODRIDO_KEY = RegistryKey.of(

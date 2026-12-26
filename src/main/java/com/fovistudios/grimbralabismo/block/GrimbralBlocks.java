@@ -1,4 +1,5 @@
 package com.fovistudios.grimbralabismo.block;
+import net.minecraft.block.AmethystClusterBlock;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
 import com.fovistudios.grimbralabismo.fluid.GrimbralFluids;
@@ -39,13 +40,14 @@ public final class GrimbralBlocks {
                     .luminance(s -> 11)));
 
     public static final Block CRISTAL_DILITIO = registerBlock("cristal_dilitio",
-            new Block(AbstractBlock.Settings.create()
-                    .mapColor(MapColor.LIME)
-                    .requiresTool()
-                    .strength(4.5f, 6.0f)
-                    .sounds(BlockSoundGroup.AMETHYST_CLUSTER)
-                    .luminance(s -> 10)
-                    .nonOpaque()));
+            new AmethystClusterBlock(7.0F, 3.0F,
+        AbstractBlock.Settings.create()
+            .solid()
+            .nonOpaque()
+            .sounds(BlockSoundGroup.AMETHYST_CLUSTER)
+            .strength(1.5F)
+            .luminance(state -> 5)
+            .pistonBehavior(PistonBehavior.DESTROY)));
 
     public static final Block HIERRO_RECALENTADO = registerBlock("hierro_recalentado",
             new Block(AbstractBlock.Settings.create()

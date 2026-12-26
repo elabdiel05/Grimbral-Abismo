@@ -1,0 +1,18 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "###",
+                    "###",
+                    "###"
+                ],
+    "key":  {
+                "#":  {
+                          "item":  "grimbralabismo:fragmento_dilitio"
+                      }
+            },
+    "result":  {
+                   "id":  "grimbralabismo:lingote_dilitio",
+                   "count":  1
+               }
+}

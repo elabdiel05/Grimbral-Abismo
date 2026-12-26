@@ -1,0 +1,14 @@
+{
+    "replace":  false,
+    "values":  [
+                   "grimbralabismo:azada_dilitio",
+                   "grimbralabismo:botas_sangre",
+                   "grimbralabismo:casco_sangre",
+                   "grimbralabismo:espada_dilitio",
+                   "grimbralabismo:grebas_sangre",
+                   "grimbralabismo:hacha_dilitio",
+                   "grimbralabismo:pala_dilitio",
+                   "grimbralabismo:peto_sangre",
+                   "grimbralabismo:pico_dilitio"
+               ]
+}

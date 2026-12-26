@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
-      "model": "grimbralabismo:block/cristal_dilitio"
-    }
+    "facing=down":  { "model": "grimbralabismo:block/cristal_dilitio", "x": 180 },
+    "facing=east":  { "model": "grimbralabismo:block/cristal_dilitio", "x": 90, "y": 90 },
+    "facing=north": { "model": "grimbralabismo:block/cristal_dilitio", "x": 90 },
+    "facing=south": { "model": "grimbralabismo:block/cristal_dilitio", "x": 90, "y": 180 },
+    "facing=up":    { "model": "grimbralabismo:block/cristal_dilitio" },
+    "facing=west":  { "model": "grimbralabismo:block/cristal_dilitio", "x": 90, "y": 270 }
   }
 }

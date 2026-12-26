@@ -1,6 +1,214 @@
 {
-  "parent": "minecraft:block/cross",
-  "textures": {
-    "cross": "grimbralabismo:block/cultivo_manzana_sangrienta_stage2"
-  }
+    "ambientocclusion":  false,
+    "textures":  {
+                     "particle":  "grimbralabismo:block/cultivo_manzana_sangrienta_pod_2",
+                     "pod":  "grimbralabismo:block/cultivo_manzana_sangrienta_pod_2",
+                     "stem":  "grimbralabismo:block/cultivo_tallo_grimbral"
+                 },
+    "elements":  [
+                     {
+                         "from":  [
+                                      4,
+                                      4,
+                                      8
+                                  ],
+                         "to":  [
+                                    12,
+                                    12,
+                                    15
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#pod"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#pod"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                0,
+                                                                0,
+                                                                16,
+                                                                16
+                                                            ],
+                                                     "texture":  "#pod"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#pod"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             0,
+                                                             0,
+                                                             16,
+                                                             16
+                                                         ],
+                                                  "texture":  "#pod"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               0,
+                                                               0,
+                                                               16,
+                                                               16
+                                                           ],
+                                                    "texture":  "#pod"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      7.5,
+                                      12,
+                                      11
+                                  ],
+                         "to":  [
+                                    8.5,
+                                    15,
+                                    12
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                4,
+                                                                4,
+                                                                12,
+                                                                12
+                                                            ],
+                                                     "texture":  "#stem"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                4,
+                                                                4,
+                                                                12,
+                                                                12
+                                                            ],
+                                                     "texture":  "#stem"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             4,
+                                                             4,
+                                                             12,
+                                                             12
+                                                         ],
+                                                  "texture":  "#stem"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                }
+                                   }
+                     },
+                     {
+                         "from":  [
+                                      7.5,
+                                      14,
+                                      12
+                                  ],
+                         "to":  [
+                                    8.5,
+                                    15,
+                                    16
+                                ],
+                         "faces":  {
+                                       "north":  {
+                                                     "uv":  [
+                                                                4,
+                                                                4,
+                                                                12,
+                                                                12
+                                                            ],
+                                                     "texture":  "#stem"
+                                                 },
+                                       "east":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                },
+                                       "south":  {
+                                                     "uv":  [
+                                                                4,
+                                                                4,
+                                                                12,
+                                                                12
+                                                            ],
+                                                     "texture":  "#stem"
+                                                 },
+                                       "west":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                },
+                                       "up":  {
+                                                  "uv":  [
+                                                             4,
+                                                             4,
+                                                             12,
+                                                             12
+                                                         ],
+                                                  "texture":  "#stem"
+                                              },
+                                       "down":  {
+                                                    "uv":  [
+                                                               4,
+                                                               4,
+                                                               12,
+                                                               12
+                                                           ],
+                                                    "texture":  "#stem"
+                                                }
+                                   }
+                     }
+                 ]
 }

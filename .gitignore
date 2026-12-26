@@ -1,0 +1,5 @@
+.gradle/
+build/
+_backup_*/
+diagnostico_*.txt
+pegar_*.txt
