@@ -22,10 +22,7 @@ jobs:
       - name: Build with Gradle
         run: |
           chmod +x gradlew
-          ./gradlew build
-
-      - name: Build Mod JAR
-        run: gradle build --no-daemon
+          ./gradlew build --no-daemon
 
       - name: Upload built JAR
         uses: actions/upload-artifact@v7
