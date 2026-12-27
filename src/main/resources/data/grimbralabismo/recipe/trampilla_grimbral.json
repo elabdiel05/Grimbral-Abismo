@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_trapdoor",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "grimbralabismo:tablones_grimbral"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:trampilla_grimbral",
+    "count": 2
+  }
+}

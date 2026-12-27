@@ -1,20 +1,15 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
-    "GCG",
-    "CRC",
-    "GCG"
+    " L ",
+    "LCL",
+    " G "
   ],
   "key": {
-    "G": {
-      "item": "grimbralabismo:gema_sangre"
-    },
-    "C": {
-      "item": "grimbralabismo:lingote_coagulado"
-    },
-    "R": {
-      "item": "grimbralabismo:corazon_roto"
-    }
+    "L": { "item": "grimbralabismo:lingote_coagulado" },
+    "C": { "item": "grimbralabismo:corazon_roto" },
+    "G": { "item": "grimbralabismo:gema_sangre" }
   },
   "result": {
     "id": "grimbralabismo:fragmento_corazon",

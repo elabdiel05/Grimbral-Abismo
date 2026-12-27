@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "grimbralabismo:block/placa_presion_grimbral"
+    },
+    "powered=true": {
+      "model": "grimbralabismo:block/placa_presion_grimbral_down"
+    }
+  }
+}

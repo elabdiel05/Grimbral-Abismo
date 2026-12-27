@@ -24,8 +24,9 @@ public class VendajeItem extends Item {
     public TypedActionResult<ItemStack> use(World world, PlayerEntity user, Hand hand) {
         ItemStack stack = user.getStackInHand(hand);
         if (!world.isClient()) {
-            user.heal(6.0f);
             user.removeStatusEffect(GrimbralStatusEffects.SANGRADO);
+            GrimbralStatusEffects.clearBleedingMaxHealthLoss(user);
+            user.heal(6.0f);
             user.getItemCooldownManager().set(this, 30);
             world.playSound(null, user.getBlockPos(), SoundEvents.ITEM_ARMOR_EQUIP_LEATHER.value(), SoundCategory.PLAYERS, 0.9f, 1.1f);
             if (!user.getAbilities().creativeMode) {

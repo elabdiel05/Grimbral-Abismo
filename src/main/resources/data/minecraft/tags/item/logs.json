@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "grimbralabismo:tronco_grimbral",
+    "grimbralabismo:tronco_grimbral_pelado",
+    "grimbralabismo:madera_grimbral",
+    "grimbralabismo:madera_grimbral_pelada",
+    "grimbralabismo:tronco_podrido",
+    "grimbralabismo:tronco_podrido_pelado",
+    "grimbralabismo:madera_podrida",
+    "grimbralabismo:madera_podrida_pelada"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "grimbralabismo:block/puerta_podrida_bottom",
+    "top": "grimbralabismo:block/puerta_podrida_top"
+  }
+}

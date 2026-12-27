@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "ingredients": [
+    {
+      "item": "grimbralabismo:tablones_podridos"
+    }
+  ],
+  "result": {
+    "id": "grimbralabismo:boton_podrido",
+    "count": 1
+  }
+}

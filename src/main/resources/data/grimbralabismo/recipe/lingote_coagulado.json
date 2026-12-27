@@ -1,20 +1,15 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
-    "GSG",
+    "PSP",
     "SDS",
-    "GSG"
+    "PSP"
   ],
   "key": {
-    "G": {
-      "item": "grimbralabismo:gema_sangre"
-    },
-    "S": {
-      "item": "grimbralabismo:lingote_sanguinita"
-    },
-    "D": {
-      "item": "grimbralabismo:lingote_dilitio"
-    }
+    "P": { "item": "grimbralabismo:pepita_sanguinita" },
+    "S": { "item": "grimbralabismo:lingote_sanguinita" },
+    "D": { "item": "grimbralabismo:fragmento_dilitio" }
   },
   "result": {
     "id": "grimbralabismo:lingote_coagulado",

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_pressure_plate",
+  "pattern": [
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "grimbralabismo:tablones_grimbral"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:placa_presion_grimbral",
+    "count": 1
+  }
+}

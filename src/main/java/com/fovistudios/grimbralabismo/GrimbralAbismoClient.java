@@ -27,6 +27,8 @@ public class GrimbralAbismoClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(GrimbralBlocks.CULTIVO_MANZANA_SANGRIENTA, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(GrimbralBlocks.CULTIVO_ARANDANO_OSCURO, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(GrimbralBlocks.YUNQUE_DILITIO, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(GrimbralBlocks.YUNQUE_DILITIO_AGRIETADO, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(GrimbralBlocks.YUNQUE_DILITIO_MUY_AGRIETADO, RenderLayer.getCutout());
 
         BlockRenderLayerMap.INSTANCE.putFluids(
                 RenderLayer.getTranslucent(),

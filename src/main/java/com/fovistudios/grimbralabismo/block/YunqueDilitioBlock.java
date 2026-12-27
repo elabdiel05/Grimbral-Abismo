@@ -93,4 +93,15 @@ public class YunqueDilitioBlock extends HorizontalFacingBlock {
                 TITLE
         );
     }
+
+    public static BlockState getNextDamagedState(BlockState state) {
+        Direction facing = state.get(FACING);
+        if (state.isOf(GrimbralBlocks.YUNQUE_DILITIO)) {
+            return GrimbralBlocks.YUNQUE_DILITIO_AGRIETADO.getDefaultState().with(FACING, facing);
+        }
+        if (state.isOf(GrimbralBlocks.YUNQUE_DILITIO_AGRIETADO)) {
+            return GrimbralBlocks.YUNQUE_DILITIO_MUY_AGRIETADO.getDefaultState().with(FACING, facing);
+        }
+        return null;
+    }
 }

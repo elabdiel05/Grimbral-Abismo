@@ -30,6 +30,24 @@ public final class GrimbralBlocks {
                     .luminance(s -> 9)
                     .nonOpaque()
                     .pistonBehavior(PistonBehavior.BLOCK)));
+    public static final Block YUNQUE_DILITIO_AGRIETADO = registerBlock("yunque_dilitio_agrietado",
+            new YunqueDilitioBlock(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.LIME)
+                    .requiresTool()
+                    .strength(8.0f, 1200.0f)
+                    .sounds(BlockSoundGroup.ANVIL)
+                    .luminance(s -> 7)
+                    .nonOpaque()
+                    .pistonBehavior(PistonBehavior.BLOCK)));
+    public static final Block YUNQUE_DILITIO_MUY_AGRIETADO = registerBlock("yunque_dilitio_muy_agrietado",
+            new YunqueDilitioBlock(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.LIME)
+                    .requiresTool()
+                    .strength(8.0f, 1200.0f)
+                    .sounds(BlockSoundGroup.ANVIL)
+                    .luminance(s -> 5)
+                    .nonOpaque()
+                    .pistonBehavior(PistonBehavior.BLOCK)));
 
     public static final Block BLOQUE_DILITIO = registerBlock("bloque_dilitio",
             new Block(AbstractBlock.Settings.create()
@@ -143,7 +161,7 @@ public final class GrimbralBlocks {
                             .sounds(BlockSoundGroup.GRAVEL)));
 
     public static final Block RAICES_SANGUINEAS = registerBlock("raices_sanguineas",
-            new RootsBlock(AbstractBlock.Settings.copy(Blocks.CRIMSON_ROOTS).mapColor(MapColor.BRIGHT_RED)));
+            new RaicesSanguineasBlock(AbstractBlock.Settings.copy(Blocks.CRIMSON_ROOTS).mapColor(MapColor.BRIGHT_RED)));
 
     public static final Block TRONCO_PODRIDO = registerBlock("tronco_podrido",
             new PillarBlock(AbstractBlock.Settings.create()

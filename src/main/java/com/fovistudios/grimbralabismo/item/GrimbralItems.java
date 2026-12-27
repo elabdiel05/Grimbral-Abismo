@@ -2,6 +2,7 @@ package com.fovistudios.grimbralabismo.item;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
+import com.fovistudios.grimbralabismo.effect.GrimbralStatusEffects;
 import com.fovistudios.grimbralabismo.fluid.GrimbralFluids;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.block.Block;
@@ -29,6 +30,8 @@ import net.minecraft.util.Rarity;
 public final class GrimbralItems {
     // BlockItems
     public static final Item YUNQUE_DILITIO = registerBlockItem("yunque_dilitio", GrimbralBlocks.YUNQUE_DILITIO);
+    public static final Item YUNQUE_DILITIO_AGRIETADO = registerBlockItem("yunque_dilitio_agrietado", GrimbralBlocks.YUNQUE_DILITIO_AGRIETADO);
+    public static final Item YUNQUE_DILITIO_MUY_AGRIETADO = registerBlockItem("yunque_dilitio_muy_agrietado", GrimbralBlocks.YUNQUE_DILITIO_MUY_AGRIETADO);
     public static final Item BLOQUE_DILITIO = registerBlockItem("bloque_dilitio", GrimbralBlocks.BLOQUE_DILITIO);
     public static final Item CRISTAL_DILITIO = registerBlockItem("cristal_dilitio", GrimbralBlocks.CRISTAL_DILITIO);
     public static final Item HIERRO_RECALENTADO = registerBlockItem("hierro_recalentado", GrimbralBlocks.HIERRO_RECALENTADO);
@@ -90,7 +93,7 @@ public final class GrimbralItems {
             new Item(new Item.Settings().food(new FoodComponent.Builder()
                     .nutrition(4)
                     .saturationModifier(0.5f)
-                    .statusEffect(new StatusEffectInstance(StatusEffects.NIGHT_VISION, 300, 0), 1.0f)
+                    .statusEffect(new StatusEffectInstance(StatusEffects.NIGHT_VISION, 100, 0), 1.0f)
                     .build())));
     public static final Item SEMILLA_ARANDANO_OSCURO = registerItem("semilla_arandano_oscuro",
             new ColganteSeedItem(GrimbralBlocks.CULTIVO_ARANDANO_OSCURO, new Item.Settings()));
@@ -153,6 +156,8 @@ public final class GrimbralItems {
                         .displayName(Text.translatable("itemGroup.grimbralabismo.main"))
                         .entries((context, entries) -> {
                             entries.add(YUNQUE_DILITIO);
+                            entries.add(YUNQUE_DILITIO_AGRIETADO);
+                            entries.add(YUNQUE_DILITIO_MUY_AGRIETADO);
                             entries.add(PLANTILLA_SANGRE_COAGULADA);
                             entries.add(PLANTILLA_DILITIO);
                             entries.add(BLOQUE_DILITIO);

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "grimbralabismo:block/yunque_dilitio_muy_agrietado"
+    },
+    "facing=east": {
+      "model": "grimbralabismo:block/yunque_dilitio_muy_agrietado",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "grimbralabismo:block/yunque_dilitio_muy_agrietado",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "grimbralabismo:block/yunque_dilitio_muy_agrietado",
+      "y": 270
+    }
+  }
+}

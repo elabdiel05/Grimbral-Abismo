@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "grimbralabismo:tronco_podrido",
+    "grimbralabismo:tronco_podrido_pelado",
+    "grimbralabismo:madera_podrida",
+    "grimbralabismo:madera_podrida_pelada",
+    "grimbralabismo:tablones_podridos",
+    "grimbralabismo:escaleras_podridas",
+    "grimbralabismo:losa_podrida",
+    "grimbralabismo:valla_podrida",
+    "grimbralabismo:puerta_valla_podrida",
+    "grimbralabismo:puerta_podrida",
+    "grimbralabismo:trampilla_podrida",
+    "grimbralabismo:placa_presion_podrida",
+    "grimbralabismo:boton_podrido",
+    "grimbralabismo:letrero_podrido",
+    "grimbralabismo:letrero_colgante_podrido"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "grimbralabismo:block/boton_grimbral"
+  }
+}

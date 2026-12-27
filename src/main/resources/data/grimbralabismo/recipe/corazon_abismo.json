@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "RGR",
+    " R "
+  ],
+  "key": {
+    "R": { "item": "grimbralabismo:roca_sanguinea" },
+    "G": { "item": "grimbralabismo:gema_sangre" }
+  },
+  "result": {
+    "id": "grimbralabismo:corazon_abismo",
+    "count": 1
+  }
+}

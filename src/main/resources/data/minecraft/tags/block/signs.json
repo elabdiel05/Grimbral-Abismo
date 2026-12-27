@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "grimbralabismo:letrero_grimbral",
+    "grimbralabismo:letrero_podrido",
+    "grimbralabismo:letrero_pared_grimbral",
+    "grimbralabismo:letrero_pared_podrido"
+  ]
+}

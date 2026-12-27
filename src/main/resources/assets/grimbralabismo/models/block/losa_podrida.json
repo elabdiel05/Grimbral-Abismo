@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "grimbralabismo:block/tablones_podridos",
+    "side": "grimbralabismo:block/losa_podrida_side",
+    "top": "grimbralabismo:block/tablones_podridos"
+  }
+}

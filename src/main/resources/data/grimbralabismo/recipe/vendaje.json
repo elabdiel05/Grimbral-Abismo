@@ -1,17 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": [
     " P ",
-    "RPR",
+    "SPS",
     " P "
   ],
   "key": {
-    "P": {
-      "item": "minecraft:paper"
-    },
-    "R": {
-      "item": "grimbralabismo:gema_sangre"
-    }
+    "P": { "item": "minecraft:paper" },
+    "S": { "item": "minecraft:string" }
   },
   "result": {
     "id": "grimbralabismo:vendaje",

@@ -1,0 +1,7 @@
+{
+  "parent": "grimbralabismo:block/yunque_dilitio",
+  "textures": {
+    "body": "grimbralabismo:block/yunque_dilitio_muy_agrietado",
+    "particle": "grimbralabismo:block/yunque_dilitio_muy_agrietado"
+  }
+}

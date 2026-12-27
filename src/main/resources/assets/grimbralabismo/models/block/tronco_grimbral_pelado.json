@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "grimbralabismo:block/tronco_grimbral_pelado_top",
+    "side": "grimbralabismo:block/tronco_grimbral_pelado_side"
+  }
+}

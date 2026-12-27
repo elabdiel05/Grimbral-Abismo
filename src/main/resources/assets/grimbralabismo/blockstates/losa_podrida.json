@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "grimbralabismo:block/losa_podrida"
+    },
+    "type=double": {
+      "model": "grimbralabismo:block/tablones_podridos"
+    },
+    "type=top": {
+      "model": "grimbralabismo:block/losa_podrida_top"
+    }
+  }
+}

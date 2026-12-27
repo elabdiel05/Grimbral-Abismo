@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "grimbralabismo:tronco_podrido_pelado"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:madera_podrida_pelada",
+    "count": 3
+  }
+}

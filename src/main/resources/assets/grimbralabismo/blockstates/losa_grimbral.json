@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "grimbralabismo:block/losa_grimbral"
+    },
+    "type=double": {
+      "model": "grimbralabismo:block/tablones_grimbral"
+    },
+    "type=top": {
+      "model": "grimbralabismo:block/losa_grimbral_top"
+    }
+  }
+}

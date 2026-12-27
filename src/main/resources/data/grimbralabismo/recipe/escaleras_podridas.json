@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_stairs",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "grimbralabismo:tablones_podridos"
+    }
+  },
+  "result": {
+    "id": "grimbralabismo:escaleras_podridas",
+    "count": 4
+  }
+}

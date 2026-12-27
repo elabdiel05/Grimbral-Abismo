@@ -1,5 +1,21 @@
+# Gradle y compilacion
 .gradle/
 build/
+out/
+run/
+*.log
+
+# Backups y archivos viejos locales
 _backup_*/
-diagnostico_*.txt
-pegar_*.txt
+_archivo/
+
+# IDEs y sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignorar JARs compilados, pero mantener el wrapper
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

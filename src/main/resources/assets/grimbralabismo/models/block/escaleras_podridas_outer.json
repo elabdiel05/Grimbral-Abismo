@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "grimbralabismo:block/tablones_podridos",
+    "side": "grimbralabismo:block/escaleras_podridas",
+    "top": "grimbralabismo:block/tablones_podridos"
+  }
+}

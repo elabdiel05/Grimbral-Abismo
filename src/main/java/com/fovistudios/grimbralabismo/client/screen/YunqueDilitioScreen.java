@@ -100,6 +100,12 @@ public class YunqueDilitioScreen extends HandledScreen<YunqueDilitioScreenHandle
         context.drawText(this.textRenderer, Text.literal("+"), 49, 52, 0x9DFF5C, false);
         context.drawText(this.textRenderer, Text.literal("+"), 85, 52, 0x9DFF5C, false);
         context.drawText(this.textRenderer, Text.literal("→"), 124, 52, 0x9DFF5C, false);
+    
+        int cost = this.handler.getLevelCost();
+        if (cost > 0 && this.client != null && this.client.player != null) {
+            boolean ok = this.client.player.getAbilities().creativeMode || this.client.player.experienceLevel >= cost;
+            context.drawText(this.textRenderer, Text.literal("Coste: " + cost), 116, 6, ok ? 0x9DFF5C : 0xFF6B6B, false);
+        }
     }
 
     @Override
