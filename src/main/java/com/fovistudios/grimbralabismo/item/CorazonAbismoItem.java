@@ -42,7 +42,8 @@ public class CorazonAbismoItem extends Item {
                     if (attr != null) {
                         EntityAttributeModifier prev = attr.getModifier(CORAZON_HP_ID);
                         double nextBonus = Math.min(40.0, (prev != null ? prev.value() : 0.0) + 20.0);
-                        attr.overwriteTemporaryModifier(new EntityAttributeModifier(
+                        attr.removeModifier(CORAZON_HP_ID);
+                        attr.addTemporaryModifier(new EntityAttributeModifier(
                                 CORAZON_HP_ID,
                                 nextBonus,
                                 EntityAttributeModifier.Operation.ADD_VALUE

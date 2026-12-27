@@ -81,7 +81,8 @@ public final class GrimbralStatusEffects {
                     double currentLoss = existing != null ? existing.value() : 0.0;
                     double stepLoss = -(2.0 + amplifier * 1.0);
                     double nextLoss = Math.max(-16.0, currentLoss + stepLoss);
-                    maxHealthAttr.overwriteTemporaryModifier(new EntityAttributeModifier(
+                    maxHealthAttr.removeModifier(SANGRADO_MAX_HEALTH_ID);
+                    maxHealthAttr.addTemporaryModifier(new EntityAttributeModifier(
                             SANGRADO_MAX_HEALTH_ID,
                             nextLoss,
                             EntityAttributeModifier.Operation.ADD_VALUE
