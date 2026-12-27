@@ -1,4 +1,6 @@
 package com.fovistudios.grimbralabismo.item;
+import net.minecraft.item.SignItem;
+import net.minecraft.item.HangingSignItem;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
 import com.fovistudios.grimbralabismo.block.GrimbralBlocks;
@@ -134,6 +136,16 @@ public final class GrimbralItems {
                     new Item.Settings().rarity(Rarity.RARE)
                             .attributeModifiers(HoeItem.createAttributeModifiers(GrimbralToolMaterials.DILITIO, -3.0f, 0.0f))));
 
+    
+    // Signs & Hanging Signs
+    public static final Item LETRERO_GRIMBRAL = registerItem("letrero_grimbral",
+            new SignItem(new Item.Settings().maxCount(16), GrimbralBlocks.LETRERO_GRIMBRAL, GrimbralBlocks.LETRERO_PARED_GRIMBRAL));
+    public static final Item LETRERO_COLGANTE_GRIMBRAL = registerItem("letrero_colgante_grimbral",
+            new HangingSignItem(GrimbralBlocks.LETRERO_COLGANTE_GRIMBRAL, GrimbralBlocks.LETRERO_COLGANTE_PARED_GRIMBRAL, new Item.Settings().maxCount(16)));
+    public static final Item LETRERO_PODRIDO = registerItem("letrero_podrido",
+            new SignItem(new Item.Settings().maxCount(16), GrimbralBlocks.LETRERO_PODRIDO, GrimbralBlocks.LETRERO_PARED_PODRIDO));
+    public static final Item LETRERO_COLGANTE_PODRIDO = registerItem("letrero_colgante_podrido",
+            new HangingSignItem(GrimbralBlocks.LETRERO_COLGANTE_PODRIDO, GrimbralBlocks.LETRERO_COLGANTE_PARED_PODRIDO, new Item.Settings().maxCount(16)));
     private static Item registerBlockItem(String name, Block block) {
         return Registry.register(Registries.ITEM, Identifier.of(GrimbralAbismoMod.MOD_ID, name),
                 new BlockItem(block, new Item.Settings()));
@@ -205,6 +217,10 @@ public final class GrimbralItems {
                             entries.add(SEMILLA_MANZANA_SANGRIENTA);
                             entries.add(ARANDANO_OSCURO);
                             entries.add(SEMILLA_ARANDANO_OSCURO);
+                        entries.add(LETRERO_COLGANTE_PODRIDO);
+                        entries.add(LETRERO_PODRIDO);
+                        entries.add(LETRERO_COLGANTE_GRIMBRAL);
+                        entries.add(LETRERO_GRIMBRAL);
                         })
                         .build()
         );

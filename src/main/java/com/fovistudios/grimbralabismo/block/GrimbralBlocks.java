@@ -1,4 +1,12 @@
 package com.fovistudios.grimbralabismo.block;
+import net.minecraft.block.WoodType;
+import net.minecraft.block.WallSignBlock;
+import net.minecraft.block.WallHangingSignBlock;
+import net.minecraft.block.SignBlock;
+import net.minecraft.block.HangingSignBlock;
+import net.minecraft.block.BlockSetType;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.BlockSetTypeBuilder;
 import net.minecraft.block.AmethystClusterBlock;
 
 import com.fovistudios.grimbralabismo.GrimbralAbismoMod;
@@ -205,6 +213,34 @@ public final class GrimbralBlocks {
             new GrimbralFruitBlock(AbstractBlock.Settings.copy(Blocks.WHEAT).mapColor(MapColor.PURPLE),
                     () -> GrimbralItems.SEMILLA_ARANDANO_OSCURO));
 
+    
+    public static final BlockSetType GRIMBRAL_BLOCK_SET = BlockSetTypeBuilder.copyOf(BlockSetType.OAK)
+            .register(Identifier.of(GrimbralAbismoMod.MOD_ID, "grimbral"));
+    public static final WoodType GRIMBRAL_WOOD_TYPE = WoodTypeBuilder.copyOf(WoodType.OAK)
+            .register(Identifier.of(GrimbralAbismoMod.MOD_ID, "grimbral"), GRIMBRAL_BLOCK_SET);
+
+    public static final BlockSetType PODRIDO_BLOCK_SET = BlockSetTypeBuilder.copyOf(BlockSetType.CRIMSON)
+            .register(Identifier.of(GrimbralAbismoMod.MOD_ID, "podrido"));
+    public static final WoodType PODRIDO_WOOD_TYPE = WoodTypeBuilder.copyOf(WoodType.CRIMSON)
+            .register(Identifier.of(GrimbralAbismoMod.MOD_ID, "podrido"), PODRIDO_BLOCK_SET);
+
+    public static final Block LETRERO_GRIMBRAL = registerBlock("letrero_grimbral",
+            new SignBlock(GRIMBRAL_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.OAK_SIGN).mapColor(MapColor.DARK_CRIMSON)));
+    public static final Block LETRERO_PARED_GRIMBRAL = registerBlock("letrero_pared_grimbral",
+            new WallSignBlock(GRIMBRAL_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.OAK_WALL_SIGN).mapColor(MapColor.DARK_CRIMSON)));
+    public static final Block LETRERO_COLGANTE_GRIMBRAL = registerBlock("letrero_colgante_grimbral",
+            new HangingSignBlock(GRIMBRAL_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.OAK_HANGING_SIGN).mapColor(MapColor.DARK_CRIMSON)));
+    public static final Block LETRERO_COLGANTE_PARED_GRIMBRAL = registerBlock("letrero_colgante_pared_grimbral",
+            new WallHangingSignBlock(GRIMBRAL_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.OAK_WALL_HANGING_SIGN).mapColor(MapColor.DARK_CRIMSON)));
+
+    public static final Block LETRERO_PODRIDO = registerBlock("letrero_podrido",
+            new SignBlock(PODRIDO_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.CRIMSON_SIGN).mapColor(MapColor.TERRACOTTA_GRAY)));
+    public static final Block LETRERO_PARED_PODRIDO = registerBlock("letrero_pared_podrido",
+            new WallSignBlock(PODRIDO_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.CRIMSON_WALL_SIGN).mapColor(MapColor.TERRACOTTA_GRAY)));
+    public static final Block LETRERO_COLGANTE_PODRIDO = registerBlock("letrero_colgante_podrido",
+            new HangingSignBlock(PODRIDO_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.CRIMSON_HANGING_SIGN).mapColor(MapColor.TERRACOTTA_GRAY)));
+    public static final Block LETRERO_COLGANTE_PARED_PODRIDO = registerBlock("letrero_colgante_pared_podrido",
+            new WallHangingSignBlock(PODRIDO_WOOD_TYPE, AbstractBlock.Settings.copy(Blocks.CRIMSON_WALL_HANGING_SIGN).mapColor(MapColor.TERRACOTTA_GRAY)));
     private static Block registerBlock(String name, Block block) {
         return Registry.register(Registries.BLOCK, Identifier.of(GrimbralAbismoMod.MOD_ID, name), block);
     }

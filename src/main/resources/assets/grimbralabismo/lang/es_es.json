@@ -67,5 +67,13 @@
     "item.grimbralabismo.yunque_dilitio_agrietado":  "Yunque de Dilitio Agrietado",
     "tooltip.grimbralabismo.corazon_abismo":  "Clic derecho: +1 barra de vida y Regeneración I permanente para todos",
     "block.grimbralabismo.yunque_dilitio_agrietado":  "Yunque de Dilitio Agrietado",
-    "screen.grimbralabismo.yunque_dilitio":  "Yunque de Dilitio"
+    "screen.grimbralabismo.yunque_dilitio":  "Yunque de Dilitio",
+    "block.grimbralabismo.letrero_colgante_grimbral":  "Letrero Colgante Grimbral",
+    "block.grimbralabismo.letrero_pared_podrido":  "Letrero Podrido de Pared",
+    "block.grimbralabismo.letrero_colgante_podrido":  "Letrero Colgante Podrido",
+    "block.grimbralabismo.letrero_colgante_pared_podrido":  "Letrero Colgante Podrido de Pared",
+    "block.grimbralabismo.letrero_pared_grimbral":  "Letrero Grimbral de Pared",
+    "block.grimbralabismo.letrero_podrido":  "Letrero Podrido",
+    "block.grimbralabismo.letrero_colgante_pared_grimbral":  "Letrero Colgante Grimbral de Pared",
+    "block.grimbralabismo.letrero_grimbral":  "Letrero Grimbral"
 }

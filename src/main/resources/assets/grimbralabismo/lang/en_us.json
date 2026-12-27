@@ -59,5 +59,13 @@
     "tooltip.grimbralabismo.vendaje":  "Right click: heals 3 hearts and clears Bleeding",
     "tooltip.grimbralabismo.corazon_abismo":  "Right click: grants Soul Binding (5 min)",
     "block.grimbralabismo.yunque_dilitio_agrietado":  "Cracked Dilithium Anvil",
-    "block.grimbralabismo.yunque_dilitio_muy_agrietado":  "Very Cracked Dilithium Anvil"
+    "block.grimbralabismo.yunque_dilitio_muy_agrietado":  "Very Cracked Dilithium Anvil",
+    "block.grimbralabismo.letrero_colgante_grimbral":  "Grimbral Hanging Sign",
+    "block.grimbralabismo.letrero_pared_podrido":  "Rotten Wall Sign",
+    "block.grimbralabismo.letrero_colgante_podrido":  "Rotten Hanging Sign",
+    "block.grimbralabismo.letrero_colgante_pared_podrido":  "Rotten Wall Hanging Sign",
+    "block.grimbralabismo.letrero_pared_grimbral":  "Grimbral Wall Sign",
+    "block.grimbralabismo.letrero_podrido":  "Rotten Sign",
+    "block.grimbralabismo.letrero_colgante_pared_grimbral":  "Grimbral Wall Hanging Sign",
+    "block.grimbralabismo.letrero_grimbral":  "Grimbral Sign"
 }
